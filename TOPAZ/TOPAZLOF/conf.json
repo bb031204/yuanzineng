@@ -1,0 +1,27 @@
+{
+  "CASE": "TOPAZ LOF",
+  "THREAD_NUM": 1,
+  "FLAG_TRANSIENT": true,
+  "CAL_TIME_SETTING": {
+    "INTERVAL": [0,800
+    ],
+    "STEP": [0.003
+    ]
+  },
+  "SAMPLING_TIME_SETTING": {
+    "INTERVAL": [0,1000000
+    ],
+    "STEP_COUNTS": [1000
+    ]
+  },
+  "HYDRO_SETTING": {
+    "RELAX_FACTOR": 1,
+    "RESIDUAL": 0.0000001,
+    "MAX_INNER_ITER": 7
+  },
+  "THERMO_SETTING": {
+    "RESIDUAL": 0.0001,
+    "FLAG_CAL": true
+  },
+  "GRAVITY": 0.0
+}

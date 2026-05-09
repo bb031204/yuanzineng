@@ -1,0 +1,6699 @@
+{
+  "HYDRO": {
+    "CIRCUIT1": {
+      "MEDIUM": "NaK",
+      "CRITICAL_FLOW": false,
+      "ELEMENT": {
+        "PIPE_UP": {
+          "TYPE": 10,
+          "L": 0.2075,
+          "A": 0.1307,
+          "χ": 1.281372549,
+          "NODE_NUM": 1,
+          "θ": 0.0,
+          "ϕ": 0.0,
+          "INITIAL_VALUE": [0,469.85,150000
+          ],
+          "SAMPLING": [
+            0
+          ]
+        },
+        "PIPE_DOWN": {
+          "TYPE": 10,
+          "L": 0.2075,
+          "A": 0.1307,
+          "χ": 1.281372549,
+          "NODE_NUM": 1,
+          "θ": 0.0,
+          "ϕ": 0.0,
+          "INITIAL_VALUE": [0,469.85,150000
+          ],
+          "SAMPLING": [
+            0
+          ]
+        },
+        "PIPE01": {
+          "TYPE": 1,
+          "L": 0.505,
+          "A": 0.000055418,
+          "χ": 0.158337143,
+          "NODE_NUM": 35,
+          "θ": 0.0,
+          "ϕ": 0.0,
+          "INITIAL_VALUE": [0,469.85,150000
+          ],
+          "FRIC_MODE": "DEFAULT",
+          "SAMPLING": [
+            0,
+            17,
+            1000
+          ]
+        },
+        "PIPE02": {
+          "TYPE": 1,
+          "L": 0.505,
+          "A": 0.00033251,
+          "χ": 0.950028571,
+          "NODE_NUM": 35,
+          "θ": 0.0,
+          "ϕ": 0.0,
+          "INITIAL_VALUE": [0,469.85,150000
+          ],
+          "FRIC_MODE": "DEFAULT",
+          "SAMPLING": [
+            0,
+            17,
+            1000
+          ]
+        },
+        "PIPE03": {
+          "TYPE": 1,
+          "L": 0.505,
+          "A": 0.00066501,
+          "χ": 1.900028571,
+          "NODE_NUM": 35,
+          "θ": 0.0,
+          "ϕ": 0.0,
+          "INITIAL_VALUE": [0,469.85,150000
+          ],
+          "FRIC_MODE": "DEFAULT",
+          "SAMPLING": [
+            0,
+            17,
+            1000
+          ]
+        },
+        "PIPE04": {
+          "TYPE": 1,
+          "L": 0.505,
+          "A": 0.00083127,
+          "χ": 2.375057143,
+          "NODE_NUM": 35,
+          "θ": 0.0,
+          "ϕ": 0.0,
+          "INITIAL_VALUE": [0,469.85,150000
+          ],
+          "FRIC_MODE": "DEFAULT",
+          "SAMPLING": [
+            0,
+            17,
+            1000
+          ]
+        },
+        "PIPE05": {
+          "TYPE": 1,
+          "L": 0.505,
+          "A": 0.00016625,
+          "χ": 0.475,
+          "NODE_NUM": 35,
+          "θ": 0.0,
+          "ϕ": 0.0,
+          "INITIAL_VALUE": [0,469.85,150000
+          ],
+          "FRIC_MODE": "DEFAULT",
+          "SAMPLING": [
+            0,
+            17,
+            1000
+          ]
+        },
+        "PIPE_HL": {
+          "TYPE": 1,
+          "L": 1.25,
+          "A": 0.0014138,
+          "χ": 0.188506667,
+          "NODE_NUM": 25,
+          "θ": 0.0,
+          "ϕ": 0.0,
+          "INITIAL_VALUE": [0,469.85,150000
+          ],
+          "FRIC_MODE": "DEFAULT",
+          "SAMPLING": [
+            0,
+            12,
+            1000
+          ]
+        },
+        "PIPE_CR1": {
+          "TYPE": 1,
+          "L": 0.022,
+          "A": 0.05695,
+          "χ": 2.610589044,
+          "NODE_NUM": 25,
+          "θ": 0.0,
+          "ϕ": 0.0,
+          "INITIAL_VALUE": [0,469.85,150000
+          ],
+          "FRIC_MODE": "DEFAULT"
+        },
+        "PIPE_H78": {
+          "TYPE": 1,
+          "L": 1.8484,
+          "A": 0.00300183,
+          "χ": 1.715331429,
+          "NODE_NUM": 25,
+          "θ": 0.0,
+          "ϕ": 0.0,
+          "INITIAL_VALUE": [0.0001,469.85,150000
+          ],
+          "FRIC_MODE": "DEFAULT"
+        },
+        "PIPE_CR2": {
+          "TYPE": 1,
+          "L": 0.022,
+          "A": 0.09302,
+          "χ": 0.08754,
+          "NODE_NUM": 25,
+          "θ": 0.0,
+          "ϕ": 0.0,
+          "INITIAL_VALUE": [0,469.85,150000
+          ],
+          "FRIC_MODE": "DEFAULT"
+        },
+        "PIPE_CL": {
+          "TYPE": 1,
+          "L": 1.75,
+          "A": 0.0014138,
+          "χ": 0.188506667,
+          "NODE_NUM": 25,
+          "θ": 0.0,
+          "ϕ": 0.0,
+          "INITIAL_VALUE": [0,469.85,150000
+          ],
+          "FRIC_MODE": "DEFAULT"
+        },
+        "PUMP01": {
+          "TYPE": 0,
+          "L": 0.28,
+          "A": 0.00156,
+          "χ": 0.196226415,
+          "NODE_NUM": 1,
+          "θ": 0.0,
+          "ϕ": 0.0,
+          "INITIAL_VALUE": [0,469.85,150000
+          ],
+          "SAMPLING": [
+            0,
+            17,
+            1000
+          ]
+        },
+        "PIPE06": {
+          "TYPE": 1,
+          "L": 1,
+          "A": 0.001527,
+          "χ": 0.339333333,
+          "NODE_NUM": 25,
+          "θ": 0.0,
+          "ϕ": 0.0,
+          "INITIAL_VALUE": [0,469.85,150000
+          ],
+          "FRIC_MODE": "DEFAULT",
+          "SAMPLING": [
+            0,
+            17,
+            1000
+          ]
+        },
+        "TDJ1": {
+          "TYPE": 5,
+          "L": 0.1,
+          "A": 0.1307,
+          "χ": 1.281372549,
+          "NODE_NUM": 1,
+          "θ": 0.0,
+          "ϕ": 0.0,
+          "INITIAL_VALUE": [1.3,469.85,130000
+          ]
+        },
+        "TDV1": {
+          "TYPE": 4,
+          "L": 0.1,
+          "A": 0.001527,
+          "χ": 0.339333333,
+          "NODE_NUM": 1,
+          "θ": 0.0,
+          "ϕ": 0.0,
+          "INITIAL_VALUE": [0,469.85,130000
+          ]
+        }
+      },
+      "LINKTABLE": {
+        "PIPE_CL": [
+          "PUMP01"
+        ],
+        "PIPE_CR1": [
+          "PIPE_H78"
+        ],
+        "PIPE_CR2": [
+          "PIPE_CL"
+        ],
+        "PIPE_DOWN": [
+          "PIPE01",
+          "PIPE02",
+          "PIPE03",
+          "PIPE04",
+          "PIPE05"
+        ],
+        "PIPE_H78": [
+          "PIPE_CR2"
+        ],
+        "PIPE_HL": [
+          "PIPE_CR1"
+        ],
+        "PIPE_UP": [
+          "PIPE_HL"
+        ],
+        "PIPE01": [
+          "PIPE_UP"
+        ],
+        "PIPE02": [
+          "PIPE_UP"
+        ],
+        "PIPE03": [
+          "PIPE_UP"
+        ],
+        "PIPE04": [
+          "PIPE_UP"
+        ],
+        "PIPE05": [
+          "PIPE_UP"
+        ],
+        "PIPE06": [
+          "TDV1"
+        ],
+        "PUMP01": [
+          "PIPE06"
+        ],
+        "TDJ1": [
+          "PIPE_DOWN"
+        ]
+      }
+    }
+  },
+  "THERMO": {
+    "TS1-2": {
+      "ELEMENT": {
+        "TS1": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 78,
+          "SIZE": [0.007,0.008
+          ],
+          "MEDIUM": "STEEL316",
+          "NODE_NUM": [
+            3,
+            25
+          ],
+          "L": 1.8484,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              4,
+              "CIRCUIT1:PIPE_H78&DEFAULT"
+            ],
+            "OUTER": [
+              99,
+              "TS2"
+            ],
+            "TOP": [
+              2,0
+            ],
+            "BOTTOM": [
+              2,0
+            ]
+          }
+        },
+        "TS2": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 78,
+          "SIZE": [0.008,0.0088
+          ],
+          "MEDIUM": "Cu",
+          "NODE_NUM": [
+            3,
+            25
+          ],
+          "L": 1.8484,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "TS1"
+            ],
+            "OUTER": [
+              5,0.3613
+            ],
+            "TOP": [
+              2,0
+            ],
+            "BOTTOM": [
+              2,0
+            ]
+          },
+          "SAMPLING": [
+            0,
+            12,
+            1000
+          ]
+        }
+      }
+    },
+    "FUEL1": {
+      "ELEMENT": {
+        "UP_INNER": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 1,
+          "SIZE": [0,0.008
+          ],
+          "MEDIUM": "PIN_REFLECT",
+          "NODE_NUM": [
+            3,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              2,0
+            ],
+            "OUTER": [
+              99,
+              "UP_OUTER"
+            ],
+            "TOP": [
+              2,0
+            ],
+            "BOTTOM": [
+              2,0
+            ]
+          }
+        },
+        "UP_OUTER": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 1,
+          "SIZE": [0.008,0.017
+          ],
+          "MEDIUM": "PIN_REFLECT",
+          "NODE_NUM": [
+            5,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "UP_INNER"
+            ],
+            "OUTER": [
+              99,
+              "UP_HeAF"
+            ],
+            "TOP": [
+              2,0
+            ],
+            "BOTTOM": [
+              99,
+              "ACTIVE"
+            ]
+          }
+        },
+        "ACTIVE": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 1,
+          "SIZE": [0.008,0.017
+          ],
+          "MEDIUM": "KJD_Fuel",
+          "NODE_NUM": [
+            5,
+            25
+          ],
+          "L": 0.375,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              2,0
+            ],
+            "OUTER": [
+              99,
+              "MID_HeAF"
+            ],
+            "TOP": [
+              99,
+              "UP_OUTER"
+            ],
+            "BOTTOM": [
+              99,
+              "DOWN_OUTER"
+            ]
+          },
+          "SAMPLING": [
+            0,
+            12,
+            1000
+          ]
+        },
+        "DOWN_INNER": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 1,
+          "SIZE": [0,0.008
+          ],
+          "MEDIUM": "PIN_REFLECT",
+          "NODE_NUM": [
+            3,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              2,0
+            ],
+            "OUTER": [
+              99,
+              "DOWN_OUTER"
+            ],
+            "TOP": [
+              2,0
+            ],
+            "BOTTOM": [
+              2,0
+            ]
+          }
+        },
+        "DOWN_OUTER": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 1,
+          "SIZE": [0.008,0.017
+          ],
+          "MEDIUM": "PIN_REFLECT",
+          "NODE_NUM": [
+            5,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "DOWN_INNER"
+            ],
+            "OUTER": [
+              99,
+              "DOWN_HeAF"
+            ],
+            "TOP": [
+              99,
+              "ACTIVE"
+            ],
+            "BOTTOM": [
+              2,0
+            ]
+          }
+        },
+        "UP_HeAF": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 1,
+          "SIZE": [0.017,0.0173
+          ],
+          "MEDIUM": "Helium",
+          "NODE_NUM": [
+            2,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "UP_OUTER"
+            ],
+            "OUTER": [
+              99,
+              "UP_FASHEJI"
+            ],
+            "TOP": [
+              2,0
+            ],
+            "BOTTOM": [
+              99,
+              "MID_HeAF"
+            ]
+          }
+        },
+        "MID_HeAF": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 1,
+          "SIZE": [0.017,0.0173
+          ],
+          "MEDIUM": "Helium",
+          "NODE_NUM": [
+            2,
+            25
+          ],
+          "L": 0.375,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "ACTIVE"
+            ],
+            "OUTER": [
+              99,
+              "MID_FASHEJI"
+            ],
+            "TOP": [
+              99,
+              "UP_HeAF"
+            ],
+            "BOTTOM": [
+              99,
+              "DOWN_HeAF"
+            ]
+          }
+        },
+        "DOWN_HeAF": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 1,
+          "SIZE": [0.017,0.0173
+          ],
+          "MEDIUM": "Helium",
+          "NODE_NUM": [
+            2,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "DOWN_OUTER"
+            ],
+            "OUTER": [
+              99,
+              "DOWN_FASHEJI"
+            ],
+            "TOP": [
+              99,
+              "MID_HeAF"
+            ],
+            "BOTTOM": [
+              2,0
+            ]
+          }
+        },
+        "UP_FASHEJI": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 1,
+          "SIZE": [0.0173,0.0196
+          ],
+          "MEDIUM": "EMITTER",
+          "NODE_NUM": [
+            3,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "UP_HeAF"
+            ],
+            "OUTER": [
+              99,
+              "UP_Cs"
+            ],
+            "TOP": [
+              2,0
+            ],
+            "BOTTOM": [
+              99,
+              "MID_FASHEJI"
+            ]
+          }
+        },
+        "MID_FASHEJI": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 1,
+          "SIZE": [0.0173,0.0196
+          ],
+          "MEDIUM": "EMITTER",
+          "NODE_NUM": [
+            3,
+            25
+          ],
+          "L": 0.375,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "MID_HeAF"
+            ],
+            "OUTER": [
+              99,
+              "MID_Cs"
+            ],
+            "TOP": [
+              99,
+              "UP_FASHEJI"
+            ],
+            "BOTTOM": [
+              99,
+              "DOWN_FASHEJI"
+            ]
+          },
+          "SAMPLING": [
+            0,
+            12,
+            1000
+          ]
+        },
+        "DOWN_FASHEJI": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 1,
+          "SIZE": [0.0173,0.0196
+          ],
+          "MEDIUM": "EMITTER",
+          "NODE_NUM": [
+            3,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "DOWN_HeAF"
+            ],
+            "OUTER": [
+              99,
+              "DOWN_Cs"
+            ],
+            "TOP": [
+              99,
+              "MID_FASHEJI"
+            ],
+            "BOTTOM": [
+              2,0
+            ]
+          }
+        },
+        "UP_Cs": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 1,
+          "SIZE": [0.0196,0.0206
+          ],
+          "MEDIUM": "Cs_Gas",
+          "NODE_NUM": [
+            2,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "UP_FASHEJI"
+            ],
+            "OUTER": [
+              99,
+              "UP_JIESHOUJI"
+            ],
+            "TOP": [
+              2,0
+            ],
+            "BOTTOM": [
+              99,
+              "MID_Cs"
+            ]
+          }
+        },
+        "MID_Cs": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 1,
+          "SIZE": [0.0196,0.0206
+          ],
+          "MEDIUM": "Cs_Gas",
+          "NODE_NUM": [
+            2,
+            25
+          ],
+          "L": 0.375,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "MID_FASHEJI"
+            ],
+            "OUTER": [
+              99,
+              "MID_JIESHOUJI"
+            ],
+            "TOP": [
+              99,
+              "UP_Cs"
+            ],
+            "BOTTOM": [
+              99,
+              "DOWN_Cs"
+            ]
+          }
+        },
+        "DOWN_Cs": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 1,
+          "SIZE": [0.0196,0.0206
+          ],
+          "MEDIUM": "Cs_Gas",
+          "NODE_NUM": [
+            2,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "DOWN_FASHEJI"
+            ],
+            "OUTER": [
+              99,
+              "DOWN_JIESHOUJI"
+            ],
+            "TOP": [
+              99,
+              "MID_Cs"
+            ],
+            "BOTTOM": [
+              2,0
+            ]
+          }
+        },
+        "UP_JIESHOUJI": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 1,
+          "SIZE": [0.0206,0.0234
+          ],
+          "MEDIUM": "COLLECTOR",
+          "NODE_NUM": [
+            3,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "UP_Cs"
+            ],
+            "OUTER": [
+              99,
+              "UP_AL2O3"
+            ],
+            "TOP": [
+              2,0
+            ],
+            "BOTTOM": [
+              99,
+              "MID_JIESHOUJI"
+            ]
+          }
+        },
+        "MID_JIESHOUJI": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 1,
+          "SIZE": [0.0206,0.0234
+          ],
+          "MEDIUM": "COLLECTOR",
+          "NODE_NUM": [
+            3,
+            25
+          ],
+          "L": 0.375,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "MID_Cs"
+            ],
+            "OUTER": [
+              99,
+              "MID_AL2O3"
+            ],
+            "TOP": [
+              99,
+              "UP_JIESHOUJI"
+            ],
+            "BOTTOM": [
+              99,
+              "DOWN_JIESHOUJI"
+            ]
+          },
+          "SAMPLING": [
+            0,
+            12,
+            1000
+          ]
+        },
+        "DOWN_JIESHOUJI": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 1,
+          "SIZE": [0.0206,0.0234
+          ],
+          "MEDIUM": "COLLECTOR",
+          "NODE_NUM": [
+            3,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "DOWN_Cs"
+            ],
+            "OUTER": [
+              99,
+              "DOWN_AL2O3"
+            ],
+            "TOP": [
+              99,
+              "MID_JIESHOUJI"
+            ],
+            "BOTTOM": [
+              2,0
+            ]
+          }
+        },
+        "UP_AL2O3": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 1,
+          "SIZE": [0.0234,0.0237
+          ],
+          "MEDIUM": "INSULATOR",
+          "NODE_NUM": [
+            3,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "UP_JIESHOUJI"
+            ],
+            "OUTER": [
+              99,
+              "UP_He"
+            ],
+            "TOP": [
+              2,0
+            ],
+            "BOTTOM": [
+              99,
+              "MID_AL2O3"
+            ]
+          }
+        },
+        "MID_AL2O3": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 1,
+          "SIZE": [0.0234,0.0237
+          ],
+          "MEDIUM": "INSULATOR",
+          "NODE_NUM": [
+            3,
+            25
+          ],
+          "L": 0.375,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "MID_JIESHOUJI"
+            ],
+            "OUTER": [
+              99,
+              "MID_He"
+            ],
+            "TOP": [
+              99,
+              "UP_AL2O3"
+            ],
+            "BOTTOM": [
+              99,
+              "DOWN_AL2O3"
+            ]
+          },
+          "SAMPLING": [
+            0,
+            12,
+            1000
+          ]
+        },
+        "DOWN_AL2O3": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 1,
+          "SIZE": [0.0234,0.0237
+          ],
+          "MEDIUM": "INSULATOR",
+          "NODE_NUM": [
+            3,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "DOWN_JIESHOUJI"
+            ],
+            "OUTER": [
+              99,
+              "DOWN_He"
+            ],
+            "TOP": [
+              99,
+              "MID_AL2O3"
+            ],
+            "BOTTOM": [
+              2,0
+            ]
+          }
+        },
+        "UP_He": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 1,
+          "SIZE": [0.0237,0.0238
+          ],
+          "MEDIUM": "Helium",
+          "NODE_NUM": [
+            2,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "UP_AL2O3"
+            ],
+            "OUTER": [
+              99,
+              "UP_STEEL1"
+            ],
+            "TOP": [
+              2,0
+            ],
+            "BOTTOM": [
+              99,
+              "MID_He"
+            ]
+          }
+        },
+        "MID_He": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 1,
+          "SIZE": [0.0237,0.0238
+          ],
+          "MEDIUM": "Helium",
+          "NODE_NUM": [
+            2,
+            25
+          ],
+          "L": 0.375,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "MID_AL2O3"
+            ],
+            "OUTER": [
+              99,
+              "MID_STEEL1"
+            ],
+            "TOP": [
+              99,
+              "UP_He"
+            ],
+            "BOTTOM": [
+              99,
+              "DOWN_He"
+            ]
+          }
+        },
+        "DOWN_He": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 1,
+          "SIZE": [0.0237,0.0238
+          ],
+          "MEDIUM": "Helium",
+          "NODE_NUM": [
+            2,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "DOWN_AL2O3"
+            ],
+            "OUTER": [
+              99,
+              "DOWN_STEEL1"
+            ],
+            "TOP": [
+              99,
+              "MID_He"
+            ],
+            "BOTTOM": [
+              2,0
+            ]
+          }
+        },
+        "UP_STEEL1": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 1,
+          "SIZE": [0.0238,0.0245
+          ],
+          "MEDIUM": "STEEL316",
+          "NODE_NUM": [
+            5,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "UP_He"
+            ],
+            "OUTER": [
+              4,
+              "CIRCUIT1:PIPE01&DEFAULT"
+            ],
+            "TOP": [
+              2,0
+            ],
+            "BOTTOM": [
+              99,
+              "MID_STEEL1"
+            ]
+          }
+        },
+        "MID_STEEL1": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 1,
+          "SIZE": [0.0238,0.0245
+          ],
+          "MEDIUM": "STEEL316",
+          "NODE_NUM": [
+            5,
+            25
+          ],
+          "L": 0.375,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "MID_He"
+            ],
+            "OUTER": [
+              4,
+              "CIRCUIT1:PIPE01&DEFAULT"
+            ],
+            "TOP": [
+              99,
+              "UP_STEEL1"
+            ],
+            "BOTTOM": [
+              99,
+              "DOWN_STEEL1"
+            ]
+          },
+          "SAMPLING": [
+            0,
+            12,
+            1000
+          ]
+        },
+        "DOWN_STEEL1": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 1,
+          "SIZE": [0.0238,0.0245
+          ],
+          "MEDIUM": "STEEL316",
+          "NODE_NUM": [
+            5,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "DOWN_He"
+            ],
+            "OUTER": [
+              4,
+              "CIRCUIT1:PIPE01&DEFAULT"
+            ],
+            "TOP": [
+              99,
+              "MID_STEEL1"
+            ],
+            "BOTTOM": [
+              2,0
+            ]
+          }
+        }
+      }
+    },
+    "MID_OUTER_1": {
+      "ELEMENT": {
+        "UP_STEEL2": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 1,
+          "SIZE": [0.0259,0.0266
+          ],
+          "MEDIUM": "STEEL316",
+          "NODE_NUM": [
+            5,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              4,
+              "CIRCUIT1:PIPE01&DEFAULT"
+            ],
+            "OUTER": [
+              99,
+              "UP_CO2+He_1"
+            ],
+            "TOP": [
+              2,0
+            ],
+            "BOTTOM": [
+              99,
+              "MID_STEEL2"
+            ]
+          }
+        },
+        "MID_STEEL2": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 1,
+          "SIZE": [0.0259,0.0266
+          ],
+          "MEDIUM": "STEEL316",
+          "NODE_NUM": [
+            5,
+            25
+          ],
+          "L": 0.375,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              4,
+              "CIRCUIT1:PIPE01&DEFAULT"
+            ],
+            "OUTER": [
+              99,
+              "MID_CO2+He_1"
+            ],
+            "TOP": [
+              99,
+              "UP_STEEL2"
+            ],
+            "BOTTOM": [
+              99,
+              "DOWN_STEEL2"
+            ]
+          },
+          "SAMPLING": [
+            0,
+            12,
+            1000
+          ]
+        },
+        "DOWN_STEEL2": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 1,
+          "SIZE": [0.0259,0.0266
+          ],
+          "MEDIUM": "STEEL316",
+          "NODE_NUM": [
+            5,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              4,
+              "CIRCUIT1:PIPE01&DEFAULT"
+            ],
+            "OUTER": [
+              99,
+              "DOWN_CO2+He_1"
+            ],
+            "TOP": [
+              99,
+              "MID_STEEL2"
+            ],
+            "BOTTOM": [
+              2,0
+            ]
+          }
+        },
+        "UP_CO2+He_1": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 1,
+          "SIZE": [0.0266,0.0275
+          ],
+          "MEDIUM": "HE_CO2",
+          "NODE_NUM": [
+            2,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "UP_STEEL2"
+            ],
+            "OUTER": [
+              99,
+              "UP_Be_INNER"
+            ],
+            "TOP": [
+              2,0
+            ],
+            "BOTTOM": [
+              99,
+              "MID_CO2+He_1"
+            ]
+          }
+        },
+        "MID_CO2+He_1": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 1,
+          "SIZE": [0.0266,0.0275
+          ],
+          "MEDIUM": "HE_CO2",
+          "NODE_NUM": [
+            2,
+            25
+          ],
+          "L": 0.375,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "MID_STEEL2"
+            ],
+            "OUTER": [
+              99,
+              "ZrH"
+            ],
+            "TOP": [
+              99,
+              "UP_CO2+He_1"
+            ],
+            "BOTTOM": [
+              99,
+              "DOWN_CO2+He_1"
+            ]
+          }
+        },
+        "DOWN_CO2+He_1": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 1,
+          "SIZE": [0.0266,0.0275
+          ],
+          "MEDIUM": "HE_CO2",
+          "NODE_NUM": [
+            2,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "DOWN_STEEL2"
+            ],
+            "OUTER": [
+              99,
+              "DOWN_Be_INNER"
+            ],
+            "TOP": [
+              99,
+              "MID_CO2+He_1"
+            ],
+            "BOTTOM": [
+              2,0
+            ]
+          }
+        },
+        "UP_Be_INNER": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 1,
+          "SIZE": [0.0275,0.26
+          ],
+          "MEDIUM": "Be",
+          "NODE_NUM": [
+            4,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 550.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "UP_CO2+He_1"
+            ],
+            "OUTER": [
+              99,
+              "UP_CO2+He_2"
+            ],
+            "TOP": [
+              2,0
+            ],
+            "BOTTOM": [
+              99,
+              "ZrH"
+            ]
+          }
+        },
+        "ZrH": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 1,
+          "SIZE": [0.0275,0.26
+          ],
+          "MEDIUM": "ZRH",
+          "NODE_NUM": [
+            4,
+            25
+          ],
+          "L": 0.375,
+          "TINITIAL": 550.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "MID_CO2+He_1"
+            ],
+            "OUTER": [
+              99,
+              "MID_CO2+He_2"
+            ],
+            "TOP": [
+              99,
+              "UP_Be_INNER"
+            ],
+            "BOTTOM": [
+              99,
+              "DOWN_Be_INNER"
+            ]
+          },
+          "SAMPLING": [
+            0,
+            12,
+            1000
+          ]
+        },
+        "DOWN_Be_INNER": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 1,
+          "SIZE": [0.0275,0.26
+          ],
+          "MEDIUM": "Be",
+          "NODE_NUM": [
+            4,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 550.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "DOWN_CO2+He_1"
+            ],
+            "OUTER": [
+              99,
+              "DOWN_CO2+He_2"
+            ],
+            "TOP": [
+              99,
+              "ZrH"
+            ],
+            "BOTTOM": [
+              2,0
+            ]
+          }
+        },
+        "UP_CO2+He_2": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 1,
+          "SIZE": [0.26,0.263
+          ],
+          "MEDIUM": "HE_CO2",
+          "NODE_NUM": [
+            2,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 500.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "UP_Be_INNER"
+            ],
+            "OUTER": [
+              99,
+              "UP_STEEL3"
+            ],
+            "TOP": [
+              2,0
+            ],
+            "BOTTOM": [
+              99,
+              "MID_CO2+He_2"
+            ]
+          }
+        },
+        "MID_CO2+He_2": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 1,
+          "SIZE": [0.26,0.263
+          ],
+          "MEDIUM": "HE_CO2",
+          "NODE_NUM": [
+            2,
+            25
+          ],
+          "L": 0.375,
+          "TINITIAL": 500.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "ZrH"
+            ],
+            "OUTER": [
+              99,
+              "MID_STEEL3"
+            ],
+            "TOP": [
+              99,
+              "UP_CO2+He_2"
+            ],
+            "BOTTOM": [
+              99,
+              "DOWN_CO2+He_2"
+            ]
+          }
+        },
+        "DOWN_CO2+He_2": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 1,
+          "SIZE": [0.26,0.263
+          ],
+          "MEDIUM": "HE_CO2",
+          "NODE_NUM": [
+            2,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 500.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "DOWN_Be_INNER"
+            ],
+            "OUTER": [
+              99,
+              "DOWN_STEEL3"
+            ],
+            "TOP": [
+              99,
+              "MID_CO2+He_2"
+            ],
+            "BOTTOM": [
+              2,0
+            ]
+          }
+        },
+        "UP_STEEL3": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 1,
+          "SIZE": [0.263,0.267
+          ],
+          "MEDIUM": "STEEL316",
+          "NODE_NUM": [
+            3,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 500.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "UP_CO2+He_2"
+            ],
+            "OUTER": [
+              2,0
+            ],
+            "TOP": [
+              2,0
+            ],
+            "BOTTOM": [
+              99,
+              "MID_STEEL3"
+            ]
+          }
+        },
+        "MID_STEEL3": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 1,
+          "SIZE": [0.263,0.267
+          ],
+          "MEDIUM": "STEEL316",
+          "NODE_NUM": [
+            3,
+            25
+          ],
+          "L": 0.375,
+          "TINITIAL": 500.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "MID_CO2+He_2"
+            ],
+            "OUTER": [
+              2,0
+            ],
+            "TOP": [
+              99,
+              "UP_STEEL3"
+            ],
+            "BOTTOM": [
+              99,
+              "DOWN_STEEL3"
+            ]
+          },
+          "SAMPLING": [
+            0,
+            12,
+            1000
+          ]
+        },
+        "DOWN_STEEL3": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 1,
+          "SIZE": [0.263,0.267
+          ],
+          "MEDIUM": "STEEL316",
+          "NODE_NUM": [
+            3,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 500.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "DOWN_CO2+He_2"
+            ],
+            "OUTER": [
+              2,0
+            ],
+            "TOP": [
+              99,
+              "MID_STEEL3"
+            ],
+            "BOTTOM": [
+              2,0
+            ]
+          }
+        }
+      }
+    },
+    "OUTER": {
+      "ELEMENT": {
+        "UP_Be_OUTER": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 1,
+          "SIZE": [0.27,0.405
+          ],
+          "MEDIUM": "Be",
+          "NODE_NUM": [
+            5,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 450.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              2,0
+            ],
+            "OUTER": [
+              5,0.213
+            ],
+            "TOP": [
+              2,0
+            ],
+            "BOTTOM": [
+              99,
+              "MID_Be_OUTER"
+            ]
+          }
+        },
+        "MID_Be_OUTER": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 1,
+          "SIZE": [0.27,0.405
+          ],
+          "MEDIUM": "Be",
+          "NODE_NUM": [
+            5,
+            25
+          ],
+          "L": 0.375,
+          "TINITIAL": 450.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              2,0
+            ],
+            "OUTER": [
+              5,0.213
+            ],
+            "TOP": [
+              99,
+              "UP_Be_OUTER"
+            ],
+            "BOTTOM": [
+              99,
+              "DOWN_Be_OUTER"
+            ]
+          },
+          "SAMPLING": [
+            0,
+            12,
+            1000
+          ]
+        },
+        "DOWN_Be_OUTER": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 1,
+          "SIZE": [0.27,0.405
+          ],
+          "MEDIUM": "Be",
+          "NODE_NUM": [
+            5,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 450.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              2,0
+            ],
+            "OUTER": [
+              5,0.213
+            ],
+            "TOP": [
+              99,
+              "MID_Be_OUTER"
+            ],
+            "BOTTOM": [
+              2,0
+            ]
+          }
+        }
+      }
+    },
+    "FUEL2": {
+      "ELEMENT": {
+        "UP_INNER": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 6,
+          "SIZE": [0,0.008
+          ],
+          "MEDIUM": "PIN_REFLECT",
+          "NODE_NUM": [
+            3,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              2,0
+            ],
+            "OUTER": [
+              99,
+              "UP_OUTER"
+            ],
+            "TOP": [
+              2,0
+            ],
+            "BOTTOM": [
+              2,0
+            ]
+          }
+        },
+        "UP_OUTER": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 6,
+          "SIZE": [0.008,0.017
+          ],
+          "MEDIUM": "PIN_REFLECT",
+          "NODE_NUM": [
+            5,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "UP_INNER"
+            ],
+            "OUTER": [
+              99,
+              "UP_HeAF"
+            ],
+            "TOP": [
+              2,0
+            ],
+            "BOTTOM": [
+              99,
+              "ACTIVE"
+            ]
+          }
+        },
+        "ACTIVE": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 6,
+          "SIZE": [0.008,0.017
+          ],
+          "MEDIUM": "KJD_Fuel",
+          "NODE_NUM": [
+            5,
+            25
+          ],
+          "L": 0.375,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              2,0
+            ],
+            "OUTER": [
+              99,
+              "MID_HeAF"
+            ],
+            "TOP": [
+              99,
+              "UP_OUTER"
+            ],
+            "BOTTOM": [
+              99,
+              "DOWN_OUTER"
+            ]
+          },
+          "SAMPLING": [
+            0,
+            12,
+            1000
+          ]
+        },
+        "DOWN_INNER": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 6,
+          "SIZE": [0,0.008
+          ],
+          "MEDIUM": "PIN_REFLECT",
+          "NODE_NUM": [
+            3,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              2,0
+            ],
+            "OUTER": [
+              99,
+              "DOWN_OUTER"
+            ],
+            "TOP": [
+              2,0
+            ],
+            "BOTTOM": [
+              2,0
+            ]
+          }
+        },
+        "DOWN_OUTER": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 6,
+          "SIZE": [0.008,0.017
+          ],
+          "MEDIUM": "PIN_REFLECT",
+          "NODE_NUM": [
+            5,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "DOWN_INNER"
+            ],
+            "OUTER": [
+              99,
+              "DOWN_HeAF"
+            ],
+            "TOP": [
+              99,
+              "ACTIVE"
+            ],
+            "BOTTOM": [
+              2,0
+            ]
+          }
+        },
+        "UP_HeAF": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 6,
+          "SIZE": [0.017,0.0173
+          ],
+          "MEDIUM": "Helium",
+          "NODE_NUM": [
+            2,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "UP_OUTER"
+            ],
+            "OUTER": [
+              99,
+              "UP_FASHEJI"
+            ],
+            "TOP": [
+              2,0
+            ],
+            "BOTTOM": [
+              99,
+              "MID_HeAF"
+            ]
+          }
+        },
+        "MID_HeAF": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 6,
+          "SIZE": [0.017,0.0173
+          ],
+          "MEDIUM": "Helium",
+          "NODE_NUM": [
+            2,
+            25
+          ],
+          "L": 0.375,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "ACTIVE"
+            ],
+            "OUTER": [
+              99,
+              "MID_FASHEJI"
+            ],
+            "TOP": [
+              99,
+              "UP_HeAF"
+            ],
+            "BOTTOM": [
+              99,
+              "DOWN_HeAF"
+            ]
+          }
+        },
+        "DOWN_HeAF": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 6,
+          "SIZE": [0.017,0.0173
+          ],
+          "MEDIUM": "Helium",
+          "NODE_NUM": [
+            2,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "DOWN_OUTER"
+            ],
+            "OUTER": [
+              99,
+              "DOWN_FASHEJI"
+            ],
+            "TOP": [
+              99,
+              "MID_HeAF"
+            ],
+            "BOTTOM": [
+              2,0
+            ]
+          }
+        },
+        "UP_FASHEJI": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 6,
+          "SIZE": [0.0173,0.0196
+          ],
+          "MEDIUM": "EMITTER",
+          "NODE_NUM": [
+            3,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "UP_HeAF"
+            ],
+            "OUTER": [
+              99,
+              "UP_Cs"
+            ],
+            "TOP": [
+              2,0
+            ],
+            "BOTTOM": [
+              99,
+              "MID_FASHEJI"
+            ]
+          }
+        },
+        "MID_FASHEJI": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 6,
+          "SIZE": [0.0173,0.0196
+          ],
+          "MEDIUM": "EMITTER",
+          "NODE_NUM": [
+            3,
+            25
+          ],
+          "L": 0.375,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "MID_HeAF"
+            ],
+            "OUTER": [
+              99,
+              "MID_Cs"
+            ],
+            "TOP": [
+              99,
+              "UP_FASHEJI"
+            ],
+            "BOTTOM": [
+              99,
+              "DOWN_FASHEJI"
+            ]
+          },
+          "SAMPLING": [
+            0,
+            12,
+            1000
+          ]
+        },
+        "DOWN_FASHEJI": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 6,
+          "SIZE": [0.0173,0.0196
+          ],
+          "MEDIUM": "EMITTER",
+          "NODE_NUM": [
+            3,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "DOWN_HeAF"
+            ],
+            "OUTER": [
+              99,
+              "DOWN_Cs"
+            ],
+            "TOP": [
+              99,
+              "MID_FASHEJI"
+            ],
+            "BOTTOM": [
+              2,0
+            ]
+          }
+        },
+        "UP_Cs": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 6,
+          "SIZE": [0.0196,0.0206
+          ],
+          "MEDIUM": "Cs_Gas",
+          "NODE_NUM": [
+            2,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "UP_FASHEJI"
+            ],
+            "OUTER": [
+              99,
+              "UP_JIESHOUJI"
+            ],
+            "TOP": [
+              2,0
+            ],
+            "BOTTOM": [
+              99,
+              "MID_Cs"
+            ]
+          }
+        },
+        "MID_Cs": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 6,
+          "SIZE": [0.0196,0.0206
+          ],
+          "MEDIUM": "Cs_Gas",
+          "NODE_NUM": [
+            2,
+            25
+          ],
+          "L": 0.375,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "MID_FASHEJI"
+            ],
+            "OUTER": [
+              99,
+              "MID_JIESHOUJI"
+            ],
+            "TOP": [
+              99,
+              "UP_Cs"
+            ],
+            "BOTTOM": [
+              99,
+              "DOWN_Cs"
+            ]
+          }
+        },
+        "DOWN_Cs": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 6,
+          "SIZE": [0.0196,0.0206
+          ],
+          "MEDIUM": "Cs_Gas",
+          "NODE_NUM": [
+            2,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "DOWN_FASHEJI"
+            ],
+            "OUTER": [
+              99,
+              "DOWN_JIESHOUJI"
+            ],
+            "TOP": [
+              99,
+              "MID_Cs"
+            ],
+            "BOTTOM": [
+              2,0
+            ]
+          }
+        },
+        "UP_JIESHOUJI": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 6,
+          "SIZE": [0.0206,0.0234
+          ],
+          "MEDIUM": "COLLECTOR",
+          "NODE_NUM": [
+            3,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "UP_Cs"
+            ],
+            "OUTER": [
+              99,
+              "UP_AL2O3"
+            ],
+            "TOP": [
+              2,0
+            ],
+            "BOTTOM": [
+              99,
+              "MID_JIESHOUJI"
+            ]
+          }
+        },
+        "MID_JIESHOUJI": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 6,
+          "SIZE": [0.0206,0.0234
+          ],
+          "MEDIUM": "COLLECTOR",
+          "NODE_NUM": [
+            3,
+            25
+          ],
+          "L": 0.375,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "MID_Cs"
+            ],
+            "OUTER": [
+              99,
+              "MID_AL2O3"
+            ],
+            "TOP": [
+              99,
+              "UP_JIESHOUJI"
+            ],
+            "BOTTOM": [
+              99,
+              "DOWN_JIESHOUJI"
+            ]
+          },
+          "SAMPLING": [
+            0,
+            12,
+            1000
+          ]
+        },
+        "DOWN_JIESHOUJI": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 6,
+          "SIZE": [0.0206,0.0234
+          ],
+          "MEDIUM": "COLLECTOR",
+          "NODE_NUM": [
+            3,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "DOWN_Cs"
+            ],
+            "OUTER": [
+              99,
+              "DOWN_AL2O3"
+            ],
+            "TOP": [
+              99,
+              "MID_JIESHOUJI"
+            ],
+            "BOTTOM": [
+              2,0
+            ]
+          }
+        },
+        "UP_AL2O3": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 6,
+          "SIZE": [0.0234,0.0237
+          ],
+          "MEDIUM": "INSULATOR",
+          "NODE_NUM": [
+            3,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "UP_JIESHOUJI"
+            ],
+            "OUTER": [
+              99,
+              "UP_He"
+            ],
+            "TOP": [
+              2,0
+            ],
+            "BOTTOM": [
+              99,
+              "MID_AL2O3"
+            ]
+          }
+        },
+        "MID_AL2O3": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 6,
+          "SIZE": [0.0234,0.0237
+          ],
+          "MEDIUM": "INSULATOR",
+          "NODE_NUM": [
+            3,
+            25
+          ],
+          "L": 0.375,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "MID_JIESHOUJI"
+            ],
+            "OUTER": [
+              99,
+              "MID_He"
+            ],
+            "TOP": [
+              99,
+              "UP_AL2O3"
+            ],
+            "BOTTOM": [
+              99,
+              "DOWN_AL2O3"
+            ]
+          },
+          "SAMPLING": [
+            0,
+            12,
+            1000
+          ]
+        },
+        "DOWN_AL2O3": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 6,
+          "SIZE": [0.0234,0.0237
+          ],
+          "MEDIUM": "INSULATOR",
+          "NODE_NUM": [
+            3,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "DOWN_JIESHOUJI"
+            ],
+            "OUTER": [
+              99,
+              "DOWN_He"
+            ],
+            "TOP": [
+              99,
+              "MID_AL2O3"
+            ],
+            "BOTTOM": [
+              2,0
+            ]
+          }
+        },
+        "UP_He": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 6,
+          "SIZE": [0.0237,0.0238
+          ],
+          "MEDIUM": "Helium",
+          "NODE_NUM": [
+            2,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "UP_AL2O3"
+            ],
+            "OUTER": [
+              99,
+              "UP_STEEL1"
+            ],
+            "TOP": [
+              2,0
+            ],
+            "BOTTOM": [
+              99,
+              "MID_He"
+            ]
+          }
+        },
+        "MID_He": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 6,
+          "SIZE": [0.0237,0.0238
+          ],
+          "MEDIUM": "Helium",
+          "NODE_NUM": [
+            2,
+            25
+          ],
+          "L": 0.375,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "MID_AL2O3"
+            ],
+            "OUTER": [
+              99,
+              "MID_STEEL1"
+            ],
+            "TOP": [
+              99,
+              "UP_He"
+            ],
+            "BOTTOM": [
+              99,
+              "DOWN_He"
+            ]
+          }
+        },
+        "DOWN_He": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 6,
+          "SIZE": [0.0237,0.0238
+          ],
+          "MEDIUM": "Helium",
+          "NODE_NUM": [
+            2,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "DOWN_AL2O3"
+            ],
+            "OUTER": [
+              99,
+              "DOWN_STEEL1"
+            ],
+            "TOP": [
+              99,
+              "MID_He"
+            ],
+            "BOTTOM": [
+              2,0
+            ]
+          }
+        },
+        "UP_STEEL1": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 6,
+          "SIZE": [0.0238,0.0245
+          ],
+          "MEDIUM": "STEEL316",
+          "NODE_NUM": [
+            5,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "UP_He"
+            ],
+            "OUTER": [
+              4,
+              "CIRCUIT1:PIPE02&DEFAULT"
+            ],
+            "TOP": [
+              2,0
+            ],
+            "BOTTOM": [
+              99,
+              "MID_STEEL1"
+            ]
+          }
+        },
+        "MID_STEEL1": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 6,
+          "SIZE": [0.0238,0.0245
+          ],
+          "MEDIUM": "STEEL316",
+          "NODE_NUM": [
+            5,
+            25
+          ],
+          "L": 0.375,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "MID_He"
+            ],
+            "OUTER": [
+              4,
+              "CIRCUIT1:PIPE02&DEFAULT"
+            ],
+            "TOP": [
+              99,
+              "UP_STEEL1"
+            ],
+            "BOTTOM": [
+              99,
+              "DOWN_STEEL1"
+            ]
+          },
+          "SAMPLING": [
+            0,
+            12,
+            1000
+          ]
+        },
+        "DOWN_STEEL1": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 6,
+          "SIZE": [0.0238,0.0245
+          ],
+          "MEDIUM": "STEEL316",
+          "NODE_NUM": [
+            5,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "DOWN_He"
+            ],
+            "OUTER": [
+              4,
+              "CIRCUIT1:PIPE02&DEFAULT"
+            ],
+            "TOP": [
+              99,
+              "MID_STEEL1"
+            ],
+            "BOTTOM": [
+              2,0
+            ]
+          }
+        }
+      }
+    },
+    "MID_OUTER_2": {
+      "ELEMENT": {
+        "UP_STEEL2": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 6,
+          "SIZE": [0.0259,0.0266
+          ],
+          "MEDIUM": "STEEL316",
+          "NODE_NUM": [
+            5,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              4,
+              "CIRCUIT1:PIPE02&DEFAULT"
+            ],
+            "OUTER": [
+              99,
+              "UP_CO2+He_1"
+            ],
+            "TOP": [
+              2,0
+            ],
+            "BOTTOM": [
+              99,
+              "MID_STEEL2"
+            ]
+          }
+        },
+        "MID_STEEL2": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 6,
+          "SIZE": [0.0259,0.0266
+          ],
+          "MEDIUM": "STEEL316",
+          "NODE_NUM": [
+            5,
+            25
+          ],
+          "L": 0.375,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              4,
+              "CIRCUIT1:PIPE02&DEFAULT"
+            ],
+            "OUTER": [
+              99,
+              "MID_CO2+He_1"
+            ],
+            "TOP": [
+              99,
+              "UP_STEEL2"
+            ],
+            "BOTTOM": [
+              99,
+              "DOWN_STEEL2"
+            ]
+          }
+        },
+        "DOWN_STEEL2": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 6,
+          "SIZE": [0.0259,0.0266
+          ],
+          "MEDIUM": "STEEL316",
+          "NODE_NUM": [
+            5,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              4,
+              "CIRCUIT1:PIPE02&DEFAULT"
+            ],
+            "OUTER": [
+              99,
+              "DOWN_CO2+He_1"
+            ],
+            "TOP": [
+              99,
+              "MID_STEEL2"
+            ],
+            "BOTTOM": [
+              2,0
+            ]
+          }
+        },
+        "UP_CO2+He_1": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 6,
+          "SIZE": [0.0266,0.0275
+          ],
+          "MEDIUM": "HE_CO2",
+          "NODE_NUM": [
+            2,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "UP_STEEL2"
+            ],
+            "OUTER": [
+              99,
+              "UP_Be_NULL"
+            ],
+            "TOP": [
+              2,0
+            ],
+            "BOTTOM": [
+              99,
+              "MID_CO2+He_1"
+            ]
+          }
+        },
+        "MID_CO2+He_1": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 6,
+          "SIZE": [0.0266,0.0275
+          ],
+          "MEDIUM": "HE_CO2",
+          "NODE_NUM": [
+            2,
+            25
+          ],
+          "L": 0.375,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "MID_STEEL2"
+            ],
+            "OUTER": [
+              99,
+              "ZrH_NULL"
+            ],
+            "TOP": [
+              99,
+              "UP_CO2+He_1"
+            ],
+            "BOTTOM": [
+              99,
+              "DOWN_CO2+He_1"
+            ]
+          }
+        },
+        "DOWN_CO2+He_1": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 6,
+          "SIZE": [0.0266,0.0275
+          ],
+          "MEDIUM": "HE_CO2",
+          "NODE_NUM": [
+            2,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "DOWN_STEEL2"
+            ],
+            "OUTER": [
+              99,
+              "DOWN_Be_NULL"
+            ],
+            "TOP": [
+              99,
+              "MID_CO2+He_1"
+            ],
+            "BOTTOM": [
+              2,0
+            ]
+          }
+        },
+        "UP_Be_NULL": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 6,
+          "SIZE": [0.0275,0.0285
+          ],
+          "MEDIUM": "Be",
+          "NODE_NUM": [
+            3,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "UP_CO2+He_1"
+            ],
+            "OUTER": [
+              6,
+              "MID_OUTER_1:UP_Be_INNER:0"
+            ],
+            "TOP": [
+              2,0
+            ],
+            "BOTTOM": [
+              99,
+              "ZrH_NULL"
+            ]
+          }
+        },
+        "ZrH_NULL": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 6,
+          "SIZE": [0.0275,0.0285
+          ],
+          "MEDIUM": "ZRH",
+          "NODE_NUM": [
+            3,
+            25
+          ],
+          "L": 0.375,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "MID_CO2+He_1"
+            ],
+            "OUTER": [
+              6,
+              "MID_OUTER_1:ZrH:0"
+            ],
+            "TOP": [
+              99,
+              "UP_Be_NULL"
+            ],
+            "BOTTOM": [
+              99,
+              "DOWN_Be_NULL"
+            ]
+          }
+        },
+        "DOWN_Be_NULL": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 6,
+          "SIZE": [0.0275,0.0285
+          ],
+          "MEDIUM": "Be",
+          "NODE_NUM": [
+            3,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "DOWN_CO2+He_1"
+            ],
+            "OUTER": [
+              6,
+              "MID_OUTER_1:DOWN_Be_INNER:0"
+            ],
+            "TOP": [
+              99,
+              "ZrH_NULL"
+            ],
+            "BOTTOM": [
+              2,0
+            ]
+          }
+        }
+      }
+    },
+    "FUEL3": {
+      "ELEMENT": {
+        "UP_INNER": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 12,
+          "SIZE": [0,0.008
+          ],
+          "MEDIUM": "PIN_REFLECT",
+          "NODE_NUM": [
+            3,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              2,0
+            ],
+            "OUTER": [
+              99,
+              "UP_OUTER"
+            ],
+            "TOP": [
+              2,0
+            ],
+            "BOTTOM": [
+              2,0
+            ]
+          }
+        },
+        "UP_OUTER": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 12,
+          "SIZE": [0.008,0.017
+          ],
+          "MEDIUM": "PIN_REFLECT",
+          "NODE_NUM": [
+            5,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "UP_INNER"
+            ],
+            "OUTER": [
+              99,
+              "UP_HeAF"
+            ],
+            "TOP": [
+              2,0
+            ],
+            "BOTTOM": [
+              99,
+              "ACTIVE"
+            ]
+          }
+        },
+        "ACTIVE": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 12,
+          "SIZE": [0.008,0.017
+          ],
+          "MEDIUM": "KJD_Fuel",
+          "NODE_NUM": [
+            5,
+            25
+          ],
+          "L": 0.375,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              2,0
+            ],
+            "OUTER": [
+              99,
+              "MID_HeAF"
+            ],
+            "TOP": [
+              99,
+              "UP_OUTER"
+            ],
+            "BOTTOM": [
+              99,
+              "DOWN_OUTER"
+            ]
+          },
+          "SAMPLING": [
+            0,
+            12,
+            1000
+          ]
+        },
+        "DOWN_INNER": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 12,
+          "SIZE": [0,0.008
+          ],
+          "MEDIUM": "PIN_REFLECT",
+          "NODE_NUM": [
+            3,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              2,0
+            ],
+            "OUTER": [
+              99,
+              "DOWN_OUTER"
+            ],
+            "TOP": [
+              2,0
+            ],
+            "BOTTOM": [
+              2,0
+            ]
+          }
+        },
+        "DOWN_OUTER": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 12,
+          "SIZE": [0.008,0.017
+          ],
+          "MEDIUM": "PIN_REFLECT",
+          "NODE_NUM": [
+            5,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "DOWN_INNER"
+            ],
+            "OUTER": [
+              99,
+              "DOWN_HeAF"
+            ],
+            "TOP": [
+              99,
+              "ACTIVE"
+            ],
+            "BOTTOM": [
+              2,0
+            ]
+          }
+        },
+        "UP_HeAF": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 12,
+          "SIZE": [0.017,0.0173
+          ],
+          "MEDIUM": "Helium",
+          "NODE_NUM": [
+            2,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "UP_OUTER"
+            ],
+            "OUTER": [
+              99,
+              "UP_FASHEJI"
+            ],
+            "TOP": [
+              2,0
+            ],
+            "BOTTOM": [
+              99,
+              "MID_HeAF"
+            ]
+          }
+        },
+        "MID_HeAF": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 12,
+          "SIZE": [0.017,0.0173
+          ],
+          "MEDIUM": "Helium",
+          "NODE_NUM": [
+            2,
+            25
+          ],
+          "L": 0.375,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "ACTIVE"
+            ],
+            "OUTER": [
+              99,
+              "MID_FASHEJI"
+            ],
+            "TOP": [
+              99,
+              "UP_HeAF"
+            ],
+            "BOTTOM": [
+              99,
+              "DOWN_HeAF"
+            ]
+          }
+        },
+        "DOWN_HeAF": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 12,
+          "SIZE": [0.017,0.0173
+          ],
+          "MEDIUM": "Helium",
+          "NODE_NUM": [
+            2,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "DOWN_OUTER"
+            ],
+            "OUTER": [
+              99,
+              "DOWN_FASHEJI"
+            ],
+            "TOP": [
+              99,
+              "MID_HeAF"
+            ],
+            "BOTTOM": [
+              2,0
+            ]
+          }
+        },
+        "UP_FASHEJI": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 12,
+          "SIZE": [0.0173,0.0196
+          ],
+          "MEDIUM": "EMITTER",
+          "NODE_NUM": [
+            3,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "UP_HeAF"
+            ],
+            "OUTER": [
+              99,
+              "UP_Cs"
+            ],
+            "TOP": [
+              2,0
+            ],
+            "BOTTOM": [
+              99,
+              "MID_FASHEJI"
+            ]
+          }
+        },
+        "MID_FASHEJI": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 12,
+          "SIZE": [0.0173,0.0196
+          ],
+          "MEDIUM": "EMITTER",
+          "NODE_NUM": [
+            3,
+            25
+          ],
+          "L": 0.375,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "MID_HeAF"
+            ],
+            "OUTER": [
+              99,
+              "MID_Cs"
+            ],
+            "TOP": [
+              99,
+              "UP_FASHEJI"
+            ],
+            "BOTTOM": [
+              99,
+              "DOWN_FASHEJI"
+            ]
+          },
+          "SAMPLING": [
+            0,
+            12,
+            1000
+          ]
+        },
+        "DOWN_FASHEJI": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 12,
+          "SIZE": [0.0173,0.0196
+          ],
+          "MEDIUM": "EMITTER",
+          "NODE_NUM": [
+            3,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "DOWN_HeAF"
+            ],
+            "OUTER": [
+              99,
+              "DOWN_Cs"
+            ],
+            "TOP": [
+              99,
+              "MID_FASHEJI"
+            ],
+            "BOTTOM": [
+              2,0
+            ]
+          }
+        },
+        "UP_Cs": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 12,
+          "SIZE": [0.0196,0.0206
+          ],
+          "MEDIUM": "Cs_Gas",
+          "NODE_NUM": [
+            2,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "UP_FASHEJI"
+            ],
+            "OUTER": [
+              99,
+              "UP_JIESHOUJI"
+            ],
+            "TOP": [
+              2,0
+            ],
+            "BOTTOM": [
+              99,
+              "MID_Cs"
+            ]
+          }
+        },
+        "MID_Cs": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 12,
+          "SIZE": [0.0196,0.0206
+          ],
+          "MEDIUM": "Cs_Gas",
+          "NODE_NUM": [
+            2,
+            25
+          ],
+          "L": 0.375,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "MID_FASHEJI"
+            ],
+            "OUTER": [
+              99,
+              "MID_JIESHOUJI"
+            ],
+            "TOP": [
+              99,
+              "UP_Cs"
+            ],
+            "BOTTOM": [
+              99,
+              "DOWN_Cs"
+            ]
+          }
+        },
+        "DOWN_Cs": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 12,
+          "SIZE": [0.0196,0.0206
+          ],
+          "MEDIUM": "Cs_Gas",
+          "NODE_NUM": [
+            2,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "DOWN_FASHEJI"
+            ],
+            "OUTER": [
+              99,
+              "DOWN_JIESHOUJI"
+            ],
+            "TOP": [
+              99,
+              "MID_Cs"
+            ],
+            "BOTTOM": [
+              2,0
+            ]
+          }
+        },
+        "UP_JIESHOUJI": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 12,
+          "SIZE": [0.0206,0.0234
+          ],
+          "MEDIUM": "COLLECTOR",
+          "NODE_NUM": [
+            3,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "UP_Cs"
+            ],
+            "OUTER": [
+              99,
+              "UP_AL2O3"
+            ],
+            "TOP": [
+              2,0
+            ],
+            "BOTTOM": [
+              99,
+              "MID_JIESHOUJI"
+            ]
+          }
+        },
+        "MID_JIESHOUJI": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 12,
+          "SIZE": [0.0206,0.0234
+          ],
+          "MEDIUM": "COLLECTOR",
+          "NODE_NUM": [
+            3,
+            25
+          ],
+          "L": 0.375,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "MID_Cs"
+            ],
+            "OUTER": [
+              99,
+              "MID_AL2O3"
+            ],
+            "TOP": [
+              99,
+              "UP_JIESHOUJI"
+            ],
+            "BOTTOM": [
+              99,
+              "DOWN_JIESHOUJI"
+            ]
+          },
+          "SAMPLING": [
+            0,
+            12,
+            1000
+          ]
+        },
+        "DOWN_JIESHOUJI": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 12,
+          "SIZE": [0.0206,0.0234
+          ],
+          "MEDIUM": "COLLECTOR",
+          "NODE_NUM": [
+            3,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "DOWN_Cs"
+            ],
+            "OUTER": [
+              99,
+              "DOWN_AL2O3"
+            ],
+            "TOP": [
+              99,
+              "MID_JIESHOUJI"
+            ],
+            "BOTTOM": [
+              2,0
+            ]
+          }
+        },
+        "UP_AL2O3": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 12,
+          "SIZE": [0.0234,0.0237
+          ],
+          "MEDIUM": "INSULATOR",
+          "NODE_NUM": [
+            3,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "UP_JIESHOUJI"
+            ],
+            "OUTER": [
+              99,
+              "UP_He"
+            ],
+            "TOP": [
+              2,0
+            ],
+            "BOTTOM": [
+              99,
+              "MID_AL2O3"
+            ]
+          }
+        },
+        "MID_AL2O3": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 12,
+          "SIZE": [0.0234,0.0237
+          ],
+          "MEDIUM": "INSULATOR",
+          "NODE_NUM": [
+            3,
+            25
+          ],
+          "L": 0.375,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "MID_JIESHOUJI"
+            ],
+            "OUTER": [
+              99,
+              "MID_He"
+            ],
+            "TOP": [
+              99,
+              "UP_AL2O3"
+            ],
+            "BOTTOM": [
+              99,
+              "DOWN_AL2O3"
+            ]
+          },
+          "SAMPLING": [
+            0,
+            12,
+            1000
+          ]
+        },
+        "DOWN_AL2O3": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 12,
+          "SIZE": [0.0234,0.0237
+          ],
+          "MEDIUM": "INSULATOR",
+          "NODE_NUM": [
+            3,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "DOWN_JIESHOUJI"
+            ],
+            "OUTER": [
+              99,
+              "DOWN_He"
+            ],
+            "TOP": [
+              99,
+              "MID_AL2O3"
+            ],
+            "BOTTOM": [
+              2,0
+            ]
+          }
+        },
+        "UP_He": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 12,
+          "SIZE": [0.0237,0.0238
+          ],
+          "MEDIUM": "Helium",
+          "NODE_NUM": [
+            2,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "UP_AL2O3"
+            ],
+            "OUTER": [
+              99,
+              "UP_STEEL1"
+            ],
+            "TOP": [
+              2,0
+            ],
+            "BOTTOM": [
+              99,
+              "MID_He"
+            ]
+          }
+        },
+        "MID_He": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 12,
+          "SIZE": [0.0237,0.0238
+          ],
+          "MEDIUM": "Helium",
+          "NODE_NUM": [
+            2,
+            25
+          ],
+          "L": 0.375,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "MID_AL2O3"
+            ],
+            "OUTER": [
+              99,
+              "MID_STEEL1"
+            ],
+            "TOP": [
+              99,
+              "UP_He"
+            ],
+            "BOTTOM": [
+              99,
+              "DOWN_He"
+            ]
+          }
+        },
+        "DOWN_He": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 12,
+          "SIZE": [0.0237,0.0238
+          ],
+          "MEDIUM": "Helium",
+          "NODE_NUM": [
+            2,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "DOWN_AL2O3"
+            ],
+            "OUTER": [
+              99,
+              "DOWN_STEEL1"
+            ],
+            "TOP": [
+              99,
+              "MID_He"
+            ],
+            "BOTTOM": [
+              2,0
+            ]
+          }
+        },
+        "UP_STEEL1": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 12,
+          "SIZE": [0.0238,0.0245
+          ],
+          "MEDIUM": "STEEL316",
+          "NODE_NUM": [
+            5,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "UP_He"
+            ],
+            "OUTER": [
+              4,
+              "CIRCUIT1:PIPE03&DEFAULT"
+            ],
+            "TOP": [
+              2,0
+            ],
+            "BOTTOM": [
+              99,
+              "MID_STEEL1"
+            ]
+          }
+        },
+        "MID_STEEL1": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 12,
+          "SIZE": [0.0238,0.0245
+          ],
+          "MEDIUM": "STEEL316",
+          "NODE_NUM": [
+            5,
+            25
+          ],
+          "L": 0.375,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "MID_He"
+            ],
+            "OUTER": [
+              4,
+              "CIRCUIT1:PIPE03&DEFAULT"
+            ],
+            "TOP": [
+              99,
+              "UP_STEEL1"
+            ],
+            "BOTTOM": [
+              99,
+              "DOWN_STEEL1"
+            ]
+          },
+          "SAMPLING": [
+            0,
+            12,
+            1000
+          ]
+        },
+        "DOWN_STEEL1": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 12,
+          "SIZE": [0.0238,0.0245
+          ],
+          "MEDIUM": "STEEL316",
+          "NODE_NUM": [
+            5,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "DOWN_He"
+            ],
+            "OUTER": [
+              4,
+              "CIRCUIT1:PIPE03&DEFAULT"
+            ],
+            "TOP": [
+              99,
+              "MID_STEEL1"
+            ],
+            "BOTTOM": [
+              2,0
+            ]
+          }
+        }
+      }
+    },
+    "MID_OUTER_3": {
+      "ELEMENT": {
+        "UP_STEEL2": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 12,
+          "SIZE": [0.0259,0.0266
+          ],
+          "MEDIUM": "STEEL316",
+          "NODE_NUM": [
+            5,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              4,
+              "CIRCUIT1:PIPE03&DEFAULT"
+            ],
+            "OUTER": [
+              99,
+              "UP_CO2+He_1"
+            ],
+            "TOP": [
+              2,0
+            ],
+            "BOTTOM": [
+              99,
+              "MID_STEEL2"
+            ]
+          }
+        },
+        "MID_STEEL2": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 12,
+          "SIZE": [0.0259,0.0266
+          ],
+          "MEDIUM": "STEEL316",
+          "NODE_NUM": [
+            5,
+            25
+          ],
+          "L": 0.375,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              4,
+              "CIRCUIT1:PIPE03&DEFAULT"
+            ],
+            "OUTER": [
+              99,
+              "MID_CO2+He_1"
+            ],
+            "TOP": [
+              99,
+              "UP_STEEL2"
+            ],
+            "BOTTOM": [
+              99,
+              "DOWN_STEEL2"
+            ]
+          }
+        },
+        "DOWN_STEEL2": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 12,
+          "SIZE": [0.0259,0.0266
+          ],
+          "MEDIUM": "STEEL316",
+          "NODE_NUM": [
+            5,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              4,
+              "CIRCUIT1:PIPE03&DEFAULT"
+            ],
+            "OUTER": [
+              99,
+              "DOWN_CO2+He_1"
+            ],
+            "TOP": [
+              99,
+              "MID_STEEL2"
+            ],
+            "BOTTOM": [
+              2,0
+            ]
+          }
+        },
+        "UP_CO2+He_1": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 12,
+          "SIZE": [0.0266,0.0275
+          ],
+          "MEDIUM": "HE_CO2",
+          "NODE_NUM": [
+            2,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "UP_STEEL2"
+            ],
+            "OUTER": [
+              99,
+              "UP_Be_NULL"
+            ],
+            "TOP": [
+              2,0
+            ],
+            "BOTTOM": [
+              99,
+              "MID_CO2+He_1"
+            ]
+          }
+        },
+        "MID_CO2+He_1": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 12,
+          "SIZE": [0.0266,0.0275
+          ],
+          "MEDIUM": "HE_CO2",
+          "NODE_NUM": [
+            2,
+            25
+          ],
+          "L": 0.375,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "MID_STEEL2"
+            ],
+            "OUTER": [
+              99,
+              "ZrH_NULL"
+            ],
+            "TOP": [
+              99,
+              "UP_CO2+He_1"
+            ],
+            "BOTTOM": [
+              99,
+              "DOWN_CO2+He_1"
+            ]
+          }
+        },
+        "DOWN_CO2+He_1": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 12,
+          "SIZE": [0.0266,0.0275
+          ],
+          "MEDIUM": "HE_CO2",
+          "NODE_NUM": [
+            2,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "DOWN_STEEL2"
+            ],
+            "OUTER": [
+              99,
+              "DOWN_Be_NULL"
+            ],
+            "TOP": [
+              99,
+              "MID_CO2+He_1"
+            ],
+            "BOTTOM": [
+              2,0
+            ]
+          }
+        },
+        "UP_Be_NULL": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 12,
+          "SIZE": [0.0275,0.0285
+          ],
+          "MEDIUM": "Be",
+          "NODE_NUM": [
+            3,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "UP_CO2+He_1"
+            ],
+            "OUTER": [
+              6,
+              "MID_OUTER_1:UP_Be_INNER:1"
+            ],
+            "TOP": [
+              2,0
+            ],
+            "BOTTOM": [
+              99,
+              "ZrH_NULL"
+            ]
+          }
+        },
+        "ZrH_NULL": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 12,
+          "SIZE": [0.0275,0.0285
+          ],
+          "MEDIUM": "ZRH",
+          "NODE_NUM": [
+            3,
+            25
+          ],
+          "L": 0.375,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "MID_CO2+He_1"
+            ],
+            "OUTER": [
+              6,
+              "MID_OUTER_1:ZrH:1"
+            ],
+            "TOP": [
+              99,
+              "UP_Be_NULL"
+            ],
+            "BOTTOM": [
+              99,
+              "DOWN_Be_NULL"
+            ]
+          }
+        },
+        "DOWN_Be_NULL": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 12,
+          "SIZE": [0.0275,0.0285
+          ],
+          "MEDIUM": "Be",
+          "NODE_NUM": [
+            3,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "DOWN_CO2+He_1"
+            ],
+            "OUTER": [
+              6,
+              "MID_OUTER_1:DOWN_Be_INNER:1"
+            ],
+            "TOP": [
+              99,
+              "ZrH_NULL"
+            ],
+            "BOTTOM": [
+              2,0
+            ]
+          }
+        }
+      }
+    },
+    "FUEL4": {
+      "ELEMENT": {
+        "UP_INNER": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 15,
+          "SIZE": [0,0.008
+          ],
+          "MEDIUM": "PIN_REFLECT",
+          "NODE_NUM": [
+            3,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              2,0
+            ],
+            "OUTER": [
+              99,
+              "UP_OUTER"
+            ],
+            "TOP": [
+              2,0
+            ],
+            "BOTTOM": [
+              2,0
+            ]
+          }
+        },
+        "UP_OUTER": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 15,
+          "SIZE": [0.008,0.017
+          ],
+          "MEDIUM": "PIN_REFLECT",
+          "NODE_NUM": [
+            5,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "UP_INNER"
+            ],
+            "OUTER": [
+              99,
+              "UP_HeAF"
+            ],
+            "TOP": [
+              2,0
+            ],
+            "BOTTOM": [
+              99,
+              "ACTIVE"
+            ]
+          }
+        },
+        "ACTIVE": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 15,
+          "SIZE": [0.008,0.017
+          ],
+          "MEDIUM": "KJD_Fuel",
+          "NODE_NUM": [
+            5,
+            25
+          ],
+          "L": 0.375,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              2,0
+            ],
+            "OUTER": [
+              99,
+              "MID_HeAF"
+            ],
+            "TOP": [
+              99,
+              "UP_OUTER"
+            ],
+            "BOTTOM": [
+              99,
+              "DOWN_OUTER"
+            ]
+          },
+          "SAMPLING": [
+            0,
+            12,
+            1000
+          ]
+        },
+        "DOWN_INNER": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 15,
+          "SIZE": [0,0.008
+          ],
+          "MEDIUM": "PIN_REFLECT",
+          "NODE_NUM": [
+            3,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              2,0
+            ],
+            "OUTER": [
+              99,
+              "DOWN_OUTER"
+            ],
+            "TOP": [
+              2,0
+            ],
+            "BOTTOM": [
+              2,0
+            ]
+          }
+        },
+        "DOWN_OUTER": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 15,
+          "SIZE": [0.008,0.017
+          ],
+          "MEDIUM": "PIN_REFLECT",
+          "NODE_NUM": [
+            5,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "DOWN_INNER"
+            ],
+            "OUTER": [
+              99,
+              "DOWN_HeAF"
+            ],
+            "TOP": [
+              99,
+              "ACTIVE"
+            ],
+            "BOTTOM": [
+              2,0
+            ]
+          }
+        },
+        "UP_HeAF": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 15,
+          "SIZE": [0.017,0.0173
+          ],
+          "MEDIUM": "Helium",
+          "NODE_NUM": [
+            2,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "UP_OUTER"
+            ],
+            "OUTER": [
+              99,
+              "UP_FASHEJI"
+            ],
+            "TOP": [
+              2,0
+            ],
+            "BOTTOM": [
+              99,
+              "MID_HeAF"
+            ]
+          }
+        },
+        "MID_HeAF": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 15,
+          "SIZE": [0.017,0.0173
+          ],
+          "MEDIUM": "Helium",
+          "NODE_NUM": [
+            2,
+            25
+          ],
+          "L": 0.375,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "ACTIVE"
+            ],
+            "OUTER": [
+              99,
+              "MID_FASHEJI"
+            ],
+            "TOP": [
+              99,
+              "UP_HeAF"
+            ],
+            "BOTTOM": [
+              99,
+              "DOWN_HeAF"
+            ]
+          }
+        },
+        "DOWN_HeAF": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 15,
+          "SIZE": [0.017,0.0173
+          ],
+          "MEDIUM": "Helium",
+          "NODE_NUM": [
+            2,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "DOWN_OUTER"
+            ],
+            "OUTER": [
+              99,
+              "DOWN_FASHEJI"
+            ],
+            "TOP": [
+              99,
+              "MID_HeAF"
+            ],
+            "BOTTOM": [
+              2,0
+            ]
+          }
+        },
+        "UP_FASHEJI": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 15,
+          "SIZE": [0.0173,0.0196
+          ],
+          "MEDIUM": "EMITTER",
+          "NODE_NUM": [
+            3,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "UP_HeAF"
+            ],
+            "OUTER": [
+              99,
+              "UP_Cs"
+            ],
+            "TOP": [
+              2,0
+            ],
+            "BOTTOM": [
+              99,
+              "MID_FASHEJI"
+            ]
+          }
+        },
+        "MID_FASHEJI": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 15,
+          "SIZE": [0.0173,0.0196
+          ],
+          "MEDIUM": "EMITTER",
+          "NODE_NUM": [
+            3,
+            25
+          ],
+          "L": 0.375,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "MID_HeAF"
+            ],
+            "OUTER": [
+              99,
+              "MID_Cs"
+            ],
+            "TOP": [
+              99,
+              "UP_FASHEJI"
+            ],
+            "BOTTOM": [
+              99,
+              "DOWN_FASHEJI"
+            ]
+          },
+          "SAMPLING": [
+            0,
+            12,
+            1000
+          ]
+        },
+        "DOWN_FASHEJI": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 15,
+          "SIZE": [0.0173,0.0196
+          ],
+          "MEDIUM": "EMITTER",
+          "NODE_NUM": [
+            3,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "DOWN_HeAF"
+            ],
+            "OUTER": [
+              99,
+              "DOWN_Cs"
+            ],
+            "TOP": [
+              99,
+              "MID_FASHEJI"
+            ],
+            "BOTTOM": [
+              2,0
+            ]
+          }
+        },
+        "UP_Cs": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 15,
+          "SIZE": [0.0196,0.0206
+          ],
+          "MEDIUM": "Cs_Gas",
+          "NODE_NUM": [
+            2,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "UP_FASHEJI"
+            ],
+            "OUTER": [
+              99,
+              "UP_JIESHOUJI"
+            ],
+            "TOP": [
+              2,0
+            ],
+            "BOTTOM": [
+              99,
+              "MID_Cs"
+            ]
+          }
+        },
+        "MID_Cs": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 15,
+          "SIZE": [0.0196,0.0206
+          ],
+          "MEDIUM": "Cs_Gas",
+          "NODE_NUM": [
+            2,
+            25
+          ],
+          "L": 0.375,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "MID_FASHEJI"
+            ],
+            "OUTER": [
+              99,
+              "MID_JIESHOUJI"
+            ],
+            "TOP": [
+              99,
+              "UP_Cs"
+            ],
+            "BOTTOM": [
+              99,
+              "DOWN_Cs"
+            ]
+          }
+        },
+        "DOWN_Cs": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 15,
+          "SIZE": [0.0196,0.0206
+          ],
+          "MEDIUM": "Cs_Gas",
+          "NODE_NUM": [
+            2,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "DOWN_FASHEJI"
+            ],
+            "OUTER": [
+              99,
+              "DOWN_JIESHOUJI"
+            ],
+            "TOP": [
+              99,
+              "MID_Cs"
+            ],
+            "BOTTOM": [
+              2,0
+            ]
+          }
+        },
+        "UP_JIESHOUJI": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 15,
+          "SIZE": [0.0206,0.0234
+          ],
+          "MEDIUM": "COLLECTOR",
+          "NODE_NUM": [
+            3,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "UP_Cs"
+            ],
+            "OUTER": [
+              99,
+              "UP_AL2O3"
+            ],
+            "TOP": [
+              2,0
+            ],
+            "BOTTOM": [
+              99,
+              "MID_JIESHOUJI"
+            ]
+          }
+        },
+        "MID_JIESHOUJI": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 15,
+          "SIZE": [0.0206,0.0234
+          ],
+          "MEDIUM": "COLLECTOR",
+          "NODE_NUM": [
+            3,
+            25
+          ],
+          "L": 0.375,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "MID_Cs"
+            ],
+            "OUTER": [
+              99,
+              "MID_AL2O3"
+            ],
+            "TOP": [
+              99,
+              "UP_JIESHOUJI"
+            ],
+            "BOTTOM": [
+              99,
+              "DOWN_JIESHOUJI"
+            ]
+          },
+          "SAMPLING": [
+            0,
+            12,
+            1000
+          ]
+        },
+        "DOWN_JIESHOUJI": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 15,
+          "SIZE": [0.0206,0.0234
+          ],
+          "MEDIUM": "COLLECTOR",
+          "NODE_NUM": [
+            3,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "DOWN_Cs"
+            ],
+            "OUTER": [
+              99,
+              "DOWN_AL2O3"
+            ],
+            "TOP": [
+              99,
+              "MID_JIESHOUJI"
+            ],
+            "BOTTOM": [
+              2,0
+            ]
+          }
+        },
+        "UP_AL2O3": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 15,
+          "SIZE": [0.0234,0.0237
+          ],
+          "MEDIUM": "INSULATOR",
+          "NODE_NUM": [
+            3,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "UP_JIESHOUJI"
+            ],
+            "OUTER": [
+              99,
+              "UP_He"
+            ],
+            "TOP": [
+              2,0
+            ],
+            "BOTTOM": [
+              99,
+              "MID_AL2O3"
+            ]
+          }
+        },
+        "MID_AL2O3": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 15,
+          "SIZE": [0.0234,0.0237
+          ],
+          "MEDIUM": "INSULATOR",
+          "NODE_NUM": [
+            3,
+            25
+          ],
+          "L": 0.375,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "MID_JIESHOUJI"
+            ],
+            "OUTER": [
+              99,
+              "MID_He"
+            ],
+            "TOP": [
+              99,
+              "UP_AL2O3"
+            ],
+            "BOTTOM": [
+              99,
+              "DOWN_AL2O3"
+            ]
+          },
+          "SAMPLING": [
+            0,
+            12,
+            1000
+          ]
+        },
+        "DOWN_AL2O3": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 15,
+          "SIZE": [0.0234,0.0237
+          ],
+          "MEDIUM": "INSULATOR",
+          "NODE_NUM": [
+            3,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "DOWN_JIESHOUJI"
+            ],
+            "OUTER": [
+              99,
+              "DOWN_He"
+            ],
+            "TOP": [
+              99,
+              "MID_AL2O3"
+            ],
+            "BOTTOM": [
+              2,0
+            ]
+          }
+        },
+        "UP_He": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 15,
+          "SIZE": [0.0237,0.0238
+          ],
+          "MEDIUM": "Helium",
+          "NODE_NUM": [
+            2,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "UP_AL2O3"
+            ],
+            "OUTER": [
+              99,
+              "UP_STEEL1"
+            ],
+            "TOP": [
+              2,0
+            ],
+            "BOTTOM": [
+              99,
+              "MID_He"
+            ]
+          }
+        },
+        "MID_He": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 15,
+          "SIZE": [0.0237,0.0238
+          ],
+          "MEDIUM": "Helium",
+          "NODE_NUM": [
+            2,
+            25
+          ],
+          "L": 0.375,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "MID_AL2O3"
+            ],
+            "OUTER": [
+              99,
+              "MID_STEEL1"
+            ],
+            "TOP": [
+              99,
+              "UP_He"
+            ],
+            "BOTTOM": [
+              99,
+              "DOWN_He"
+            ]
+          }
+        },
+        "DOWN_He": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 15,
+          "SIZE": [0.0237,0.0238
+          ],
+          "MEDIUM": "Helium",
+          "NODE_NUM": [
+            2,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "DOWN_AL2O3"
+            ],
+            "OUTER": [
+              99,
+              "DOWN_STEEL1"
+            ],
+            "TOP": [
+              99,
+              "MID_He"
+            ],
+            "BOTTOM": [
+              2,0
+            ]
+          }
+        },
+        "UP_STEEL1": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 15,
+          "SIZE": [0.0238,0.0245
+          ],
+          "MEDIUM": "STEEL316",
+          "NODE_NUM": [
+            5,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "UP_He"
+            ],
+            "OUTER": [
+              4,
+              "CIRCUIT1:PIPE04&DEFAULT"
+            ],
+            "TOP": [
+              2,0
+            ],
+            "BOTTOM": [
+              99,
+              "MID_STEEL1"
+            ]
+          }
+        },
+        "MID_STEEL1": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 15,
+          "SIZE": [0.0238,0.0245
+          ],
+          "MEDIUM": "STEEL316",
+          "NODE_NUM": [
+            5,
+            25
+          ],
+          "L": 0.375,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "MID_He"
+            ],
+            "OUTER": [
+              4,
+              "CIRCUIT1:PIPE04&DEFAULT"
+            ],
+            "TOP": [
+              99,
+              "UP_STEEL1"
+            ],
+            "BOTTOM": [
+              99,
+              "DOWN_STEEL1"
+            ]
+          },
+          "SAMPLING": [
+            0,
+            12,
+            1000
+          ]
+        },
+        "DOWN_STEEL1": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 15,
+          "SIZE": [0.0238,0.0245
+          ],
+          "MEDIUM": "STEEL316",
+          "NODE_NUM": [
+            5,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "DOWN_He"
+            ],
+            "OUTER": [
+              4,
+              "CIRCUIT1:PIPE04&DEFAULT"
+            ],
+            "TOP": [
+              99,
+              "MID_STEEL1"
+            ],
+            "BOTTOM": [
+              2,0
+            ]
+          }
+        }
+      }
+    },
+    "MID_OUTER_4": {
+      "ELEMENT": {
+        "UP_STEEL2": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 15,
+          "SIZE": [0.0259,0.0266
+          ],
+          "MEDIUM": "STEEL316",
+          "NODE_NUM": [
+            5,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              4,
+              "CIRCUIT1:PIPE04&DEFAULT"
+            ],
+            "OUTER": [
+              99,
+              "UP_CO2+He_1"
+            ],
+            "TOP": [
+              2,0
+            ],
+            "BOTTOM": [
+              99,
+              "MID_STEEL2"
+            ]
+          }
+        },
+        "MID_STEEL2": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 15,
+          "SIZE": [0.0259,0.0266
+          ],
+          "MEDIUM": "STEEL316",
+          "NODE_NUM": [
+            5,
+            25
+          ],
+          "L": 0.375,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              4,
+              "CIRCUIT1:PIPE04&DEFAULT"
+            ],
+            "OUTER": [
+              99,
+              "MID_CO2+He_1"
+            ],
+            "TOP": [
+              99,
+              "UP_STEEL2"
+            ],
+            "BOTTOM": [
+              99,
+              "DOWN_STEEL2"
+            ]
+          }
+        },
+        "DOWN_STEEL2": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 15,
+          "SIZE": [0.0259,0.0266
+          ],
+          "MEDIUM": "STEEL316",
+          "NODE_NUM": [
+            5,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              4,
+              "CIRCUIT1:PIPE04&DEFAULT"
+            ],
+            "OUTER": [
+              99,
+              "DOWN_CO2+He_1"
+            ],
+            "TOP": [
+              99,
+              "MID_STEEL2"
+            ],
+            "BOTTOM": [
+              2,0
+            ]
+          }
+        },
+        "UP_CO2+He_1": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 15,
+          "SIZE": [0.0266,0.0275
+          ],
+          "MEDIUM": "HE_CO2",
+          "NODE_NUM": [
+            2,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "UP_STEEL2"
+            ],
+            "OUTER": [
+              99,
+              "UP_Be_NULL"
+            ],
+            "TOP": [
+              2,0
+            ],
+            "BOTTOM": [
+              99,
+              "MID_CO2+He_1"
+            ]
+          }
+        },
+        "MID_CO2+He_1": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 15,
+          "SIZE": [0.0266,0.0275
+          ],
+          "MEDIUM": "HE_CO2",
+          "NODE_NUM": [
+            2,
+            25
+          ],
+          "L": 0.375,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "MID_STEEL2"
+            ],
+            "OUTER": [
+              99,
+              "ZrH_NULL"
+            ],
+            "TOP": [
+              99,
+              "UP_CO2+He_1"
+            ],
+            "BOTTOM": [
+              99,
+              "DOWN_CO2+He_1"
+            ]
+          }
+        },
+        "DOWN_CO2+He_1": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 15,
+          "SIZE": [0.0266,0.0275
+          ],
+          "MEDIUM": "HE_CO2",
+          "NODE_NUM": [
+            2,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "DOWN_STEEL2"
+            ],
+            "OUTER": [
+              99,
+              "DOWN_Be_NULL"
+            ],
+            "TOP": [
+              99,
+              "MID_CO2+He_1"
+            ],
+            "BOTTOM": [
+              2,0
+            ]
+          }
+        },
+        "UP_Be_NULL": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 15,
+          "SIZE": [0.0275,0.0285
+          ],
+          "MEDIUM": "Be",
+          "NODE_NUM": [
+            3,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "UP_CO2+He_1"
+            ],
+            "OUTER": [
+              6,
+              "MID_OUTER_1:UP_Be_INNER:2"
+            ],
+            "TOP": [
+              2,0
+            ],
+            "BOTTOM": [
+              99,
+              "ZrH_NULL"
+            ]
+          }
+        },
+        "ZrH_NULL": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 15,
+          "SIZE": [0.0275,0.0285
+          ],
+          "MEDIUM": "ZRH",
+          "NODE_NUM": [
+            3,
+            25
+          ],
+          "L": 0.375,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "MID_CO2+He_1"
+            ],
+            "OUTER": [
+              6,
+              "MID_OUTER_1:ZrH:2"
+            ],
+            "TOP": [
+              99,
+              "UP_Be_NULL"
+            ],
+            "BOTTOM": [
+              99,
+              "DOWN_Be_NULL"
+            ]
+          }
+        },
+        "DOWN_Be_NULL": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 15,
+          "SIZE": [0.0275,0.0285
+          ],
+          "MEDIUM": "Be",
+          "NODE_NUM": [
+            3,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "DOWN_CO2+He_1"
+            ],
+            "OUTER": [
+              6,
+              "MID_OUTER_1:DOWN_Be_INNER:2"
+            ],
+            "TOP": [
+              99,
+              "ZrH_NULL"
+            ],
+            "BOTTOM": [
+              2,0
+            ]
+          }
+        }
+      }
+    },
+    "FUEL5": {
+      "ELEMENT": {
+        "UP_INNER": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 3,
+          "SIZE": [0,0.008
+          ],
+          "MEDIUM": "PIN_REFLECT",
+          "NODE_NUM": [
+            3,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              2,0
+            ],
+            "OUTER": [
+              99,
+              "UP_OUTER"
+            ],
+            "TOP": [
+              2,0
+            ],
+            "BOTTOM": [
+              2,0
+            ]
+          }
+        },
+        "UP_OUTER": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 3,
+          "SIZE": [0.008,0.017
+          ],
+          "MEDIUM": "PIN_REFLECT",
+          "NODE_NUM": [
+            5,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "UP_INNER"
+            ],
+            "OUTER": [
+              99,
+              "UP_HeAF"
+            ],
+            "TOP": [
+              2,0
+            ],
+            "BOTTOM": [
+              99,
+              "ACTIVE"
+            ]
+          }
+        },
+        "ACTIVE": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 3,
+          "SIZE": [0.008,0.017
+          ],
+          "MEDIUM": "KJD_Fuel",
+          "NODE_NUM": [
+            5,
+            25
+          ],
+          "L": 0.375,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              2,0
+            ],
+            "OUTER": [
+              99,
+              "MID_HeAF"
+            ],
+            "TOP": [
+              99,
+              "UP_OUTER"
+            ],
+            "BOTTOM": [
+              99,
+              "DOWN_OUTER"
+            ]
+          },
+          "SAMPLING": [
+            0,
+            12,
+            1000
+          ]
+        },
+        "DOWN_INNER": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 3,
+          "SIZE": [0,0.008
+          ],
+          "MEDIUM": "PIN_REFLECT",
+          "NODE_NUM": [
+            3,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              2,0
+            ],
+            "OUTER": [
+              99,
+              "DOWN_OUTER"
+            ],
+            "TOP": [
+              2,0
+            ],
+            "BOTTOM": [
+              2,0
+            ]
+          }
+        },
+        "DOWN_OUTER": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 3,
+          "SIZE": [0.008,0.017
+          ],
+          "MEDIUM": "PIN_REFLECT",
+          "NODE_NUM": [
+            5,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "DOWN_INNER"
+            ],
+            "OUTER": [
+              99,
+              "DOWN_HeAF"
+            ],
+            "TOP": [
+              99,
+              "ACTIVE"
+            ],
+            "BOTTOM": [
+              2,0
+            ]
+          }
+        },
+        "UP_HeAF": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 3,
+          "SIZE": [0.017,0.0173
+          ],
+          "MEDIUM": "Helium",
+          "NODE_NUM": [
+            2,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "UP_OUTER"
+            ],
+            "OUTER": [
+              99,
+              "UP_FASHEJI"
+            ],
+            "TOP": [
+              2,0
+            ],
+            "BOTTOM": [
+              99,
+              "MID_HeAF"
+            ]
+          }
+        },
+        "MID_HeAF": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 3,
+          "SIZE": [0.017,0.0173
+          ],
+          "MEDIUM": "Helium",
+          "NODE_NUM": [
+            2,
+            25
+          ],
+          "L": 0.375,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "ACTIVE"
+            ],
+            "OUTER": [
+              99,
+              "MID_FASHEJI"
+            ],
+            "TOP": [
+              99,
+              "UP_HeAF"
+            ],
+            "BOTTOM": [
+              99,
+              "DOWN_HeAF"
+            ]
+          }
+        },
+        "DOWN_HeAF": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 3,
+          "SIZE": [0.017,0.0173
+          ],
+          "MEDIUM": "Helium",
+          "NODE_NUM": [
+            2,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "DOWN_OUTER"
+            ],
+            "OUTER": [
+              99,
+              "DOWN_FASHEJI"
+            ],
+            "TOP": [
+              99,
+              "MID_HeAF"
+            ],
+            "BOTTOM": [
+              2,0
+            ]
+          }
+        },
+        "UP_FASHEJI": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 3,
+          "SIZE": [0.0173,0.0196
+          ],
+          "MEDIUM": "EMITTER",
+          "NODE_NUM": [
+            3,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "UP_HeAF"
+            ],
+            "OUTER": [
+              99,
+              "UP_Cs"
+            ],
+            "TOP": [
+              2,0
+            ],
+            "BOTTOM": [
+              99,
+              "MID_FASHEJI"
+            ]
+          }
+        },
+        "MID_FASHEJI": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 3,
+          "SIZE": [0.0173,0.0196
+          ],
+          "MEDIUM": "EMITTER",
+          "NODE_NUM": [
+            3,
+            25
+          ],
+          "L": 0.375,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "MID_HeAF"
+            ],
+            "OUTER": [
+              99,
+              "MID_Cs"
+            ],
+            "TOP": [
+              99,
+              "UP_FASHEJI"
+            ],
+            "BOTTOM": [
+              99,
+              "DOWN_FASHEJI"
+            ]
+          },
+          "SAMPLING": [
+            0,
+            12,
+            1000
+          ]
+        },
+        "DOWN_FASHEJI": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 3,
+          "SIZE": [0.0173,0.0196
+          ],
+          "MEDIUM": "EMITTER",
+          "NODE_NUM": [
+            3,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "DOWN_HeAF"
+            ],
+            "OUTER": [
+              99,
+              "DOWN_Cs"
+            ],
+            "TOP": [
+              99,
+              "MID_FASHEJI"
+            ],
+            "BOTTOM": [
+              2,0
+            ]
+          }
+        },
+        "UP_Cs": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 3,
+          "SIZE": [0.0196,0.0206
+          ],
+          "MEDIUM": "Cs_Gas",
+          "NODE_NUM": [
+            2,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "UP_FASHEJI"
+            ],
+            "OUTER": [
+              99,
+              "UP_JIESHOUJI"
+            ],
+            "TOP": [
+              2,0
+            ],
+            "BOTTOM": [
+              99,
+              "MID_Cs"
+            ]
+          }
+        },
+        "MID_Cs": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 3,
+          "SIZE": [0.0196,0.0206
+          ],
+          "MEDIUM": "Cs_Gas",
+          "NODE_NUM": [
+            2,
+            25
+          ],
+          "L": 0.375,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "MID_FASHEJI"
+            ],
+            "OUTER": [
+              99,
+              "MID_JIESHOUJI"
+            ],
+            "TOP": [
+              99,
+              "UP_Cs"
+            ],
+            "BOTTOM": [
+              99,
+              "DOWN_Cs"
+            ]
+          }
+        },
+        "DOWN_Cs": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 3,
+          "SIZE": [0.0196,0.0206
+          ],
+          "MEDIUM": "Cs_Gas",
+          "NODE_NUM": [
+            2,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "DOWN_FASHEJI"
+            ],
+            "OUTER": [
+              99,
+              "DOWN_JIESHOUJI"
+            ],
+            "TOP": [
+              99,
+              "MID_Cs"
+            ],
+            "BOTTOM": [
+              2,0
+            ]
+          }
+        },
+        "UP_JIESHOUJI": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 3,
+          "SIZE": [0.0206,0.0234
+          ],
+          "MEDIUM": "COLLECTOR",
+          "NODE_NUM": [
+            3,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "UP_Cs"
+            ],
+            "OUTER": [
+              99,
+              "UP_AL2O3"
+            ],
+            "TOP": [
+              2,0
+            ],
+            "BOTTOM": [
+              99,
+              "MID_JIESHOUJI"
+            ]
+          }
+        },
+        "MID_JIESHOUJI": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 3,
+          "SIZE": [0.0206,0.0234
+          ],
+          "MEDIUM": "COLLECTOR",
+          "NODE_NUM": [
+            3,
+            25
+          ],
+          "L": 0.375,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "MID_Cs"
+            ],
+            "OUTER": [
+              99,
+              "MID_AL2O3"
+            ],
+            "TOP": [
+              99,
+              "UP_JIESHOUJI"
+            ],
+            "BOTTOM": [
+              99,
+              "DOWN_JIESHOUJI"
+            ]
+          },
+          "SAMPLING": [
+            0,
+            12,
+            1000
+          ]
+        },
+        "DOWN_JIESHOUJI": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 3,
+          "SIZE": [0.0206,0.0234
+          ],
+          "MEDIUM": "COLLECTOR",
+          "NODE_NUM": [
+            3,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "DOWN_Cs"
+            ],
+            "OUTER": [
+              99,
+              "DOWN_AL2O3"
+            ],
+            "TOP": [
+              99,
+              "MID_JIESHOUJI"
+            ],
+            "BOTTOM": [
+              2,0
+            ]
+          }
+        },
+        "UP_AL2O3": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 3,
+          "SIZE": [0.0234,0.0237
+          ],
+          "MEDIUM": "INSULATOR",
+          "NODE_NUM": [
+            3,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "UP_JIESHOUJI"
+            ],
+            "OUTER": [
+              99,
+              "UP_He"
+            ],
+            "TOP": [
+              2,0
+            ],
+            "BOTTOM": [
+              99,
+              "MID_AL2O3"
+            ]
+          }
+        },
+        "MID_AL2O3": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 3,
+          "SIZE": [0.0234,0.0237
+          ],
+          "MEDIUM": "INSULATOR",
+          "NODE_NUM": [
+            3,
+            25
+          ],
+          "L": 0.375,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "MID_JIESHOUJI"
+            ],
+            "OUTER": [
+              99,
+              "MID_He"
+            ],
+            "TOP": [
+              99,
+              "UP_AL2O3"
+            ],
+            "BOTTOM": [
+              99,
+              "DOWN_AL2O3"
+            ]
+          },
+          "SAMPLING": [
+            0,
+            12,
+            1000
+          ]
+        },
+        "DOWN_AL2O3": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 3,
+          "SIZE": [0.0234,0.0237
+          ],
+          "MEDIUM": "INSULATOR",
+          "NODE_NUM": [
+            3,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "DOWN_JIESHOUJI"
+            ],
+            "OUTER": [
+              99,
+              "DOWN_He"
+            ],
+            "TOP": [
+              99,
+              "MID_AL2O3"
+            ],
+            "BOTTOM": [
+              2,0
+            ]
+          }
+        },
+        "UP_He": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 3,
+          "SIZE": [0.0237,0.0238
+          ],
+          "MEDIUM": "Helium",
+          "NODE_NUM": [
+            2,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "UP_AL2O3"
+            ],
+            "OUTER": [
+              99,
+              "UP_STEEL1"
+            ],
+            "TOP": [
+              2,0
+            ],
+            "BOTTOM": [
+              99,
+              "MID_He"
+            ]
+          }
+        },
+        "MID_He": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 3,
+          "SIZE": [0.0237,0.0238
+          ],
+          "MEDIUM": "Helium",
+          "NODE_NUM": [
+            2,
+            25
+          ],
+          "L": 0.375,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "MID_AL2O3"
+            ],
+            "OUTER": [
+              99,
+              "MID_STEEL1"
+            ],
+            "TOP": [
+              99,
+              "UP_He"
+            ],
+            "BOTTOM": [
+              99,
+              "DOWN_He"
+            ]
+          }
+        },
+        "DOWN_He": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 3,
+          "SIZE": [0.0237,0.0238
+          ],
+          "MEDIUM": "Helium",
+          "NODE_NUM": [
+            2,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "DOWN_AL2O3"
+            ],
+            "OUTER": [
+              99,
+              "DOWN_STEEL1"
+            ],
+            "TOP": [
+              99,
+              "MID_He"
+            ],
+            "BOTTOM": [
+              2,0
+            ]
+          }
+        },
+        "UP_STEEL1": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 3,
+          "SIZE": [0.0238,0.0245
+          ],
+          "MEDIUM": "STEEL316",
+          "NODE_NUM": [
+            5,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "UP_He"
+            ],
+            "OUTER": [
+              4,
+              "CIRCUIT1:PIPE05&DEFAULT"
+            ],
+            "TOP": [
+              2,0
+            ],
+            "BOTTOM": [
+              99,
+              "MID_STEEL1"
+            ]
+          }
+        },
+        "MID_STEEL1": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 3,
+          "SIZE": [0.0238,0.0245
+          ],
+          "MEDIUM": "STEEL316",
+          "NODE_NUM": [
+            5,
+            25
+          ],
+          "L": 0.375,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "MID_He"
+            ],
+            "OUTER": [
+              4,
+              "CIRCUIT1:PIPE05&DEFAULT"
+            ],
+            "TOP": [
+              99,
+              "UP_STEEL1"
+            ],
+            "BOTTOM": [
+              99,
+              "DOWN_STEEL1"
+            ]
+          },
+          "SAMPLING": [
+            0,
+            12,
+            1000
+          ]
+        },
+        "DOWN_STEEL1": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 3,
+          "SIZE": [0.0238,0.0245
+          ],
+          "MEDIUM": "STEEL316",
+          "NODE_NUM": [
+            5,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "DOWN_He"
+            ],
+            "OUTER": [
+              4,
+              "CIRCUIT1:PIPE05&DEFAULT"
+            ],
+            "TOP": [
+              99,
+              "MID_STEEL1"
+            ],
+            "BOTTOM": [
+              2,0
+            ]
+          }
+        }
+      }
+    },
+    "MID_OUTER_5": {
+      "ELEMENT": {
+        "UP_STEEL2": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 3,
+          "SIZE": [0.0259,0.0266
+          ],
+          "MEDIUM": "STEEL316",
+          "NODE_NUM": [
+            5,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              4,
+              "CIRCUIT1:PIPE05&DEFAULT"
+            ],
+            "OUTER": [
+              99,
+              "UP_CO2+He_1"
+            ],
+            "TOP": [
+              2,0
+            ],
+            "BOTTOM": [
+              99,
+              "MID_STEEL2"
+            ]
+          }
+        },
+        "MID_STEEL2": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 3,
+          "SIZE": [0.0259,0.0266
+          ],
+          "MEDIUM": "STEEL316",
+          "NODE_NUM": [
+            5,
+            25
+          ],
+          "L": 0.375,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              4,
+              "CIRCUIT1:PIPE05&DEFAULT"
+            ],
+            "OUTER": [
+              99,
+              "MID_CO2+He_1"
+            ],
+            "TOP": [
+              99,
+              "UP_STEEL2"
+            ],
+            "BOTTOM": [
+              99,
+              "DOWN_STEEL2"
+            ]
+          }
+        },
+        "DOWN_STEEL2": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 3,
+          "SIZE": [0.0259,0.0266
+          ],
+          "MEDIUM": "STEEL316",
+          "NODE_NUM": [
+            5,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              4,
+              "CIRCUIT1:PIPE05&DEFAULT"
+            ],
+            "OUTER": [
+              99,
+              "DOWN_CO2+He_1"
+            ],
+            "TOP": [
+              99,
+              "MID_STEEL2"
+            ],
+            "BOTTOM": [
+              2,0
+            ]
+          }
+        },
+        "UP_CO2+He_1": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 3,
+          "SIZE": [0.0266,0.0275
+          ],
+          "MEDIUM": "HE_CO2",
+          "NODE_NUM": [
+            2,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "UP_STEEL2"
+            ],
+            "OUTER": [
+              99,
+              "UP_Be_NULL"
+            ],
+            "TOP": [
+              2,0
+            ],
+            "BOTTOM": [
+              99,
+              "MID_CO2+He_1"
+            ]
+          }
+        },
+        "MID_CO2+He_1": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 3,
+          "SIZE": [0.0266,0.0275
+          ],
+          "MEDIUM": "HE_CO2",
+          "NODE_NUM": [
+            2,
+            25
+          ],
+          "L": 0.375,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "MID_STEEL2"
+            ],
+            "OUTER": [
+              99,
+              "ZrH_NULL"
+            ],
+            "TOP": [
+              99,
+              "UP_CO2+He_1"
+            ],
+            "BOTTOM": [
+              99,
+              "DOWN_CO2+He_1"
+            ]
+          }
+        },
+        "DOWN_CO2+He_1": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 3,
+          "SIZE": [0.0266,0.0275
+          ],
+          "MEDIUM": "HE_CO2",
+          "NODE_NUM": [
+            2,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "DOWN_STEEL2"
+            ],
+            "OUTER": [
+              99,
+              "DOWN_Be_NULL"
+            ],
+            "TOP": [
+              99,
+              "MID_CO2+He_1"
+            ],
+            "BOTTOM": [
+              2,0
+            ]
+          }
+        },
+        "UP_Be_NULL": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 3,
+          "SIZE": [0.0275,0.0285
+          ],
+          "MEDIUM": "Be",
+          "NODE_NUM": [
+            3,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "UP_CO2+He_1"
+            ],
+            "OUTER": [
+              6,
+              "MID_OUTER_1:UP_Be_INNER:3"
+            ],
+            "TOP": [
+              2,0
+            ],
+            "BOTTOM": [
+              99,
+              "ZrH_NULL"
+            ]
+          }
+        },
+        "ZrH_NULL": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 3,
+          "SIZE": [0.0275,0.0285
+          ],
+          "MEDIUM": "ZRH",
+          "NODE_NUM": [
+            3,
+            25
+          ],
+          "L": 0.375,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "MID_CO2+He_1"
+            ],
+            "OUTER": [
+              6,
+              "MID_OUTER_1:ZrH:3"
+            ],
+            "TOP": [
+              99,
+              "UP_Be_NULL"
+            ],
+            "BOTTOM": [
+              99,
+              "DOWN_Be_NULL"
+            ]
+          }
+        },
+        "DOWN_Be_NULL": {
+          "P_D": 1.0,
+          "TYPE": 1,
+          "NUM": 3,
+          "SIZE": [0.0275,0.0285
+          ],
+          "MEDIUM": "Be",
+          "NODE_NUM": [
+            3,
+            5
+          ],
+          "L": 0.065,
+          "TINITIAL": 600.0,
+          "BOUNDARY_CONDITION": {
+            "INNER": [
+              99,
+              "DOWN_CO2+He_1"
+            ],
+            "OUTER": [
+              6,
+              "MID_OUTER_1:DOWN_Be_INNER:3"
+            ],
+            "TOP": [
+              99,
+              "ZrH_NULL"
+            ],
+            "BOTTOM": [
+              2,0
+            ]
+          }
+        }
+      }
+    }
+  },
+  "CONTROL": {
+    "COND": {
+      "TOPCON": {
+        "ARGS": [
+          "TIME"
+        ],
+        "EXPRESSION": "V0-90000000.0"
+      },
+      "LOFCON": {
+        "ARGS": [
+          "TIME"
+        ],
+        "EXPRESSION": "V0-100"
+      }
+    },
+    "ACTION": {
+      "QControl": {
+        "COND": [
+          [
+            "LOFCON"
+          ]
+        ],
+        "OBJECT": [
+          "HYDRO:CIRCUIT1:TDJ1"
+        ],
+        "TYPE": "Q",
+        "VALUE": 1.3,
+        "ACTOR": {
+          "TYPE": "RTIME",
+          "X": [0,30,1000000000
+          ],
+          "Y": [
+            "(-0.014*V0+1.3)/1.3",
+            "1"
+          ]
+        }
+      },
+      "ACTIVE": {
+        "COND": [
+          [
+            "TOPCON"
+          ]
+        ],
+        "OBJECT": [
+          "THERMO:FUEL1:ACTIVE",
+          "THERMO:FUEL2:ACTIVE",
+          "THERMO:FUEL3:ACTIVE",
+          "THERMO:FUEL4:ACTIVE",
+          "THERMO:FUEL5:ACTIVE"
+        ],
+        "TYPE": "TPT",
+        "VALUE": 15879.33399,
+        "ACTOR": {
+          "TYPE": "RTIME",
+          "X": [0,199,206,290,1000000000
+          ],
+          "Y": [
+            "(115+0.73433*V0-0.01498*V0^2+1.58007E-4*V0^3-7.49343E-7*V0^4+1.33215E-9*V0^5)/115",
+            "(1343.0229-5.9771*V0)/115",
+            "(-826.58968+14.37932*V0-0.08272*V0^2+2.12126E-4*V0^3-2.04391E-7*V0^4)/115",
+            "1"
+          ]
+        },
+        "DISTRIBUTION": {
+          "RATIO": [3499.73186,3210.67763,3238.65062,2965.13694,2965.13694
+          ]
+        }
+      },
+      "ZrH": {
+        "COND": [
+          [
+            "TOPCON"
+          ]
+        ],
+        "OBJECT": [
+          "THERMO:MID_OUTER_1:ZrH"
+        ],
+        "TYPE": "TPT",
+        "VALUE": 3692.655,
+        "ACTOR": {
+          "TYPE": "RTIME",
+          "X": [0,199,206,290,1000000000
+          ],
+          "Y": [
+            "(115+0.73433*V0-0.01498*V0^2+1.58007E-4*V0^3-7.49343E-7*V0^4+1.33215E-9*V0^5)/115",
+            "(1343.0229-5.9771*V0)/115",
+            "(-826.58968+14.37932*V0^1-0.08272*V0^2+2.12126E-4*V0^3-2.04391E-7*V0^4)/115",
+            "1"
+          ]
+        },
+        "DISTRIBUTION": {
+          "0": [2.574462333,3.205847667,3.771388667,4.274070333,4.716590667,5.101363667,5.430526667,5.70592,5.929116667,6.10138,6.22373,6.29684,6.32117,6.29684,6.22373,6.10138,5.929116667,5.70592,5.430526667,5.101363667,4.716590667,4.274070333,3.771388667,3.205847667,2.574462333
+          ]
+        }
+      },
+      "CE_Be": {
+        "COND": [
+          [
+            "TOPCON"
+          ]
+        ],
+        "OBJECT": [
+          "THERMO:OUTER:UP_Be_OUTER",
+          "THERMO:OUTER:MID_Be_OUTER",
+          "THERMO:OUTER:DOWN_Be_OUTER"
+        ],
+        "TYPE": "TPT",
+        "VALUE": 1081.7716,
+        "ACTOR": {
+          "TYPE": "RTIME",
+          "X": [0,199,206,290,1000000000
+          ],
+          "Y": [
+            "(115+0.73433*V0-0.01498*V0^2+1.58007E-4*V0^3-7.49343E-7*V0^4+1.33215E-9*V0^5)/115",
+            "(1343.0229-5.9771*V0)/115",
+            "(-826.58968+14.37932*V0^1-0.08272*V0^2+2.12126E-4*V0^3-2.04391E-7*V0^4)/115",
+            "1"
+          ]
+        },
+        "DISTRIBUTION": {
+          "RATIO": [5,25,5
+          ]
+        }
+      },
+      "DUAN_Be": {
+        "COND": [
+          [
+            "TOPCON"
+          ]
+        ],
+        "OBJECT": [
+          "THERMO:MID_OUTER_1:UP_Be_INNER",
+          "THERMO:MID_OUTER_1:DOWN_Be_INNER"
+        ],
+        "TYPE": "TPT",
+        "VALUE": 110.3359,
+        "ACTOR": {
+          "TYPE": "RTIME",
+          "X": [0,199,206,290,1000000000
+          ],
+          "Y": [
+            "(115+0.73433*V0-0.01498*V0^2+1.58007E-4*V0^3-7.49343E-7*V0^4+1.33215E-9*V0^5)/115",
+            "(1343.0229-5.9771*V0)/115",
+            "(-826.58968+14.37932*V0^1-0.08272*V0^2+2.12126E-4*V0^3-2.04391E-7*V0^4)/115",
+            "1"
+          ]
+        },
+        "DISTRIBUTION": {
+          "RATIO": [5,5
+          ]
+        }
+      }
+    }
+  },
+  "INTERFACE": {
+    "RADIATION": {
+      "ACTIVE<->FASHEJI": {
+        "ε": [
+          "0.800000",
+          "0.520000"
+        ],
+        "INNER": [
+          "FUEL1:ACTIVE:0:24",
+          "FUEL2:ACTIVE:0:24",
+          "FUEL3:ACTIVE:0:24",
+          "FUEL4:ACTIVE:0:24",
+          "FUEL5:ACTIVE:0:24"
+        ],
+        "OUTER": [
+          "FUEL1:MID_FASHEJI:0:24",
+          "FUEL2:MID_FASHEJI:0:24",
+          "FUEL3:MID_FASHEJI:0:24",
+          "FUEL4:MID_FASHEJI:0:24",
+          "FUEL5:MID_FASHEJI:0:24"
+        ]
+      },
+      "BeO<->FASHEJI": {
+        "ε": [
+          "0.300000",
+          "0.520000"
+        ],
+        "INNER": [
+          "FUEL1:DOWN_OUTER:0:4",
+          "FUEL2:DOWN_OUTER:0:4",
+          "FUEL3:DOWN_OUTER:0:4",
+          "FUEL4:DOWN_OUTER:0:4",
+          "FUEL5:DOWN_OUTER:0:4",
+          "FUEL1:UP_OUTER:0:4",
+          "FUEL2:UP_OUTER:0:4",
+          "FUEL3:UP_OUTER:0:4",
+          "FUEL4:UP_OUTER:0:4",
+          "FUEL5:UP_OUTER:0:4"
+        ],
+        "OUTER": [
+          "FUEL1:DOWN_FASHEJI:0:4",
+          "FUEL2:DOWN_FASHEJI:0:4",
+          "FUEL3:DOWN_FASHEJI:0:4",
+          "FUEL4:DOWN_FASHEJI:0:4",
+          "FUEL5:DOWN_FASHEJI:0:4",
+          "FUEL1:UP_FASHEJI:0:4",
+          "FUEL2:UP_FASHEJI:0:4",
+          "FUEL3:UP_FASHEJI:0:4",
+          "FUEL4:UP_FASHEJI:0:4",
+          "FUEL5:UP_FASHEJI:0:4"
+        ]
+      },
+      "FASHEJI<->JIESHOUJI": {
+        "ε": [
+          "0.520000",
+          "0.300000"
+        ],
+        "INNER": [
+          "FUEL1:DOWN_FASHEJI:0:4",
+          "FUEL2:DOWN_FASHEJI:0:4",
+          "FUEL3:DOWN_FASHEJI:0:4",
+          "FUEL4:DOWN_FASHEJI:0:4",
+          "FUEL5:DOWN_FASHEJI:0:4",
+          "FUEL1:MID_FASHEJI:0:24",
+          "FUEL2:MID_FASHEJI:0:24",
+          "FUEL3:MID_FASHEJI:0:24",
+          "FUEL4:MID_FASHEJI:0:24",
+          "FUEL5:MID_FASHEJI:0:24",
+          "FUEL1:UP_FASHEJI:0:4",
+          "FUEL2:UP_FASHEJI:0:4",
+          "FUEL3:UP_FASHEJI:0:4",
+          "FUEL4:UP_FASHEJI:0:4",
+          "FUEL5:UP_FASHEJI:0:4"
+        ],
+        "OUTER": [
+          "FUEL1:DOWN_JIESHOUJI:0:4",
+          "FUEL2:DOWN_JIESHOUJI:0:4",
+          "FUEL3:DOWN_JIESHOUJI:0:4",
+          "FUEL4:DOWN_JIESHOUJI:0:4",
+          "FUEL5:DOWN_JIESHOUJI:0:4",
+          "FUEL1:MID_JIESHOUJI:0:24",
+          "FUEL2:MID_JIESHOUJI:0:24",
+          "FUEL3:MID_JIESHOUJI:0:24",
+          "FUEL4:MID_JIESHOUJI:0:24",
+          "FUEL5:MID_JIESHOUJI:0:24",
+          "FUEL1:UP_JIESHOUJI:0:4",
+          "FUEL2:UP_JIESHOUJI:0:4",
+          "FUEL3:UP_JIESHOUJI:0:4",
+          "FUEL4:UP_JIESHOUJI:0:4",
+          "FUEL5:UP_JIESHOUJI:0:4"
+        ]
+      },
+      "AL2O3<->STEEL1": {
+        "ε": [
+          "0.480000",
+          "0.183000"
+        ],
+        "INNER": [
+          "FUEL1:DOWN_AL2O3:0:4",
+          "FUEL2:DOWN_AL2O3:0:4",
+          "FUEL3:DOWN_AL2O3:0:4",
+          "FUEL4:DOWN_AL2O3:0:4",
+          "FUEL5:DOWN_AL2O3:0:4",
+          "FUEL1:MID_AL2O3:0:24",
+          "FUEL2:MID_AL2O3:0:24",
+          "FUEL3:MID_AL2O3:0:24",
+          "FUEL4:MID_AL2O3:0:24",
+          "FUEL5:MID_AL2O3:0:24",
+          "FUEL1:UP_AL2O3:0:4",
+          "FUEL2:UP_AL2O3:0:4",
+          "FUEL3:UP_AL2O3:0:4",
+          "FUEL4:UP_AL2O3:0:4",
+          "FUEL5:UP_AL2O3:0:4"
+        ],
+        "OUTER": [
+          "FUEL1:DOWN_STEEL1:0:4",
+          "FUEL2:DOWN_STEEL1:0:4",
+          "FUEL3:DOWN_STEEL1:0:4",
+          "FUEL4:DOWN_STEEL1:0:4",
+          "FUEL5:DOWN_STEEL1:0:4",
+          "FUEL1:MID_STEEL1:0:24",
+          "FUEL2:MID_STEEL1:0:24",
+          "FUEL3:MID_STEEL1:0:24",
+          "FUEL4:MID_STEEL1:0:24",
+          "FUEL5:MID_STEEL1:0:24",
+          "FUEL1:UP_STEEL1:0:4",
+          "FUEL2:UP_STEEL1:0:4",
+          "FUEL3:UP_STEEL1:0:4",
+          "FUEL4:UP_STEEL1:0:4",
+          "FUEL5:UP_STEEL1:0:4"
+        ]
+      },
+      "STEEL2<->ZrH": {
+        "ε": [
+          "0.183000",
+          "0.230000"
+        ],
+        "INNER": [
+          "MID_OUTER_1:MID_STEEL2:0:24",
+          "MID_OUTER_2:MID_STEEL2:0:24",
+          "MID_OUTER_3:MID_STEEL2:0:24",
+          "MID_OUTER_4:MID_STEEL2:0:24",
+          "MID_OUTER_5:MID_STEEL2:0:24"
+        ],
+        "OUTER": [
+          "MID_OUTER_1:ZrH:0:24",
+          "MID_OUTER_2:ZrH_NULL:0:24",
+          "MID_OUTER_3:ZrH_NULL:0:24",
+          "MID_OUTER_4:ZrH_NULL:0:24",
+          "MID_OUTER_5:ZrH_NULL:0:24"
+        ]
+      },
+      "STEEL2<->Be": {
+        "ε": [
+          "0.183000",
+          "0.213000"
+        ],
+        "INNER": [
+          "MID_OUTER_1:DOWN_STEEL2:0:4",
+          "MID_OUTER_2:DOWN_STEEL2:0:4",
+          "MID_OUTER_3:DOWN_STEEL2:0:4",
+          "MID_OUTER_4:DOWN_STEEL2:0:4",
+          "MID_OUTER_5:DOWN_STEEL2:0:4",
+          "MID_OUTER_1:UP_STEEL2:0:4",
+          "MID_OUTER_2:UP_STEEL2:0:4",
+          "MID_OUTER_3:UP_STEEL2:0:4",
+          "MID_OUTER_4:UP_STEEL2:0:4",
+          "MID_OUTER_5:UP_STEEL2:0:4"
+        ],
+        "OUTER": [
+          "MID_OUTER_1:DOWN_Be_INNER:0:4",
+          "MID_OUTER_2:DOWN_Be_NULL:0:4",
+          "MID_OUTER_3:DOWN_Be_NULL:0:4",
+          "MID_OUTER_4:DOWN_Be_NULL:0:4",
+          "MID_OUTER_5:DOWN_Be_NULL:0:4",
+          "MID_OUTER_1:UP_Be_INNER:0:4",
+          "MID_OUTER_2:UP_Be_NULL:0:4",
+          "MID_OUTER_3:UP_Be_NULL:0:4",
+          "MID_OUTER_4:UP_Be_NULL:0:4",
+          "MID_OUTER_5:UP_Be_NULL:0:4"
+        ]
+      },
+      "Be<->STEEL3": {
+        "ε": [
+          "0.213000",
+          "0.183000"
+        ],
+        "INNER": [
+          "MID_OUTER_1:DOWN_Be_INNER:0:4",
+          "MID_OUTER_1:UP_Be_INNER:0:4"
+        ],
+        "OUTER": [
+          "MID_OUTER_1:DOWN_STEEL3:0:4",
+          "MID_OUTER_1:UP_STEEL3:0:4"
+        ]
+      },
+      "ZrH<->STEEL3": {
+        "ε": [
+          "0.230000",
+          "0.183000"
+        ],
+        "INNER": [
+          "MID_OUTER_1:ZrH:0:24"
+        ],
+        "OUTER": [
+          "MID_OUTER_1:MID_STEEL3:0:24"
+        ]
+      },
+      "STEEL3<->Be": {
+        "ε": [
+          "0.183000",
+          "0.213000"
+        ],
+        "INNER": [
+          "MID_OUTER_1:DOWN_STEEL3:0:4",
+          "MID_OUTER_1:MID_STEEL3:0:24",
+          "MID_OUTER_1:UP_STEEL3:0:4"
+        ],
+        "OUTER": [
+          "OUTER:DOWN_Be_OUTER:0:4",
+          "OUTER:MID_Be_OUTER:0:24",
+          "OUTER:UP_Be_OUTER:0:4"
+        ]
+      }
+    },
+    "ELECTRIC": {
+      "elec1": {
+        "TYPE": 0,
+        "TCS": 304,
+        "R": 0.1261,
+        "ELEMENT": {
+          "TE": [
+            "FUEL1:MID_FASHEJI",
+            "FUEL2:MID_FASHEJI",
+            "FUEL3:MID_FASHEJI",
+            "FUEL4:MID_FASHEJI"
+          ],
+          "TC": [
+            "FUEL1:MID_JIESHOUJI",
+            "FUEL2:MID_JIESHOUJI",
+            "FUEL3:MID_JIESHOUJI",
+            "FUEL4:MID_JIESHOUJI"
+          ],
+          "R": [0.00025,0.00025
+          ]
+        }
+      },
+      "elec2": {
+        "TYPE": 1,
+        "TCS": 304,
+        "R": 0.00098,
+        "ELEMENT": {
+          "TE": [
+            "FUEL5:MID_FASHEJI"
+          ],
+          "TC": [
+            "FUEL5:MID_JIESHOUJI"
+          ],
+          "R": [0,0
+          ]
+        }
+      }
+    }
+  }
+}
